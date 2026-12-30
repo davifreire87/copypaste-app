@@ -50,8 +50,8 @@
 
 | Sistema | Versão |
 |---|---|
-| **Windows** | Windows 11, de 64 bits |
-| **Mac** | macOS 13 Ventura ou mais novo, em Macs com processador Intel |
+| **Windows** | Windows 10 ou mais novo, em qualquer processador: [64 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe), [32 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-32bits.exe) ou [ARM](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-arm64.exe) |
+| **Mac** | macOS 13 Ventura ou mais novo, em Macs com Intel ou com chip da Apple (M1 em diante) |
 
 ## Instalar
 
@@ -71,7 +71,7 @@
 
 ## Os avisos do Windows e do Mac
 
-Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. **Confirme só se você baixou o copypaste desta página.**
+Na primeira vez que você abre um app baixado da internet, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. **Confirme só se você baixou o copypaste desta página.**
 
 ### No Windows
 
@@ -80,7 +80,7 @@ Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e 
 <td width="50%" valign="top">
 <img src="arte/alerta-smartscreen.svg" alt="Aviso azul do Windows" width="100%">
 <br><b>O Windows protegeu o computador</b>
-<br><br>O Windows ainda não conhece o app.
+<br><br>O Windows confirma com você os apps novos que você baixa da internet.
 <br><br><b>O que fazer:</b> clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.
 </td>
 <td width="50%" valign="top">
