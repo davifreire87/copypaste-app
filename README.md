@@ -2,9 +2,9 @@
   <a href="https://davifreire87.github.io/copypaste-app/"><img src="arte/capa.svg" alt="Desenho em 8 bits: um texto, uma foto e um arquivo saltam de um Mac para um computador com Windows" width="100%"></a>
 </p>
 
-<h1 align="center">Copie no Mac. Cole no Windows.</h1>
+<h1 align="center">Copie em um. Cole no outro.</h1>
 
-<p align="center">E vice-versa. Textos, imagens e arquivos vão direto de um computador seu para o outro, pela rede da sua casa.</p>
+<p align="center"><b>Do Windows para o Mac e do Mac para o Windows.</b><br>Textos, imagens e arquivos vão direto de um computador seu para o outro, criptografados.</p>
 
 <p align="center">
   <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe"><b>⬇ Baixar para Windows</b></a>
@@ -16,25 +16,46 @@
 
 ## Como funciona
 
-<img src="arte/passos.svg" alt="Três passos: abrir nos dois computadores, digitar o código de 6 números, copiar e colar" width="100%">
+<img src="arte/passos.svg" alt="Três passos: abrir nos dois computadores, digitar o código no primeiro uso, copiar e colar" width="100%">
 
-1. **Abra nos dois computadores.** Só aparece um ícone, perto do relógio no Windows e no alto da tela no Mac.
-2. **Digite o código, uma vez só.** Em um, clique no ícone › `Mostrar código`. No outro, em `Entrar em um grupo…`.
-3. **Copie em um, cole no outro.** Com os atalhos de sempre. O app nunca cola por você.
+1. **Abra nos dois.** Só aparece um ícone, perto do relógio no Windows e no alto da tela no Mac.
+2. **Conecte uma vez só.** No primeiro uso, clique em `Mostrar código` em um e em `Entrar em um grupo…` no outro. Depois eles se conectam sozinhos, sem código.
+3. **Copie e cole.** Com os atalhos de sempre, nos dois sentidos.
 
-## O que vai de um para o outro
+## Seguro do começo ao fim
+
+<img src="arte/seguranca.svg" alt="Um Mac e um computador com Windows ligados direto, com um cadeado no caminho" width="100%">
+
+| | |
+|---|---|
+| 🔒 **Criptografia de ponta a ponta** | Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise |
+| 🏠 **Direto, sem servidor** | Vai pela sua rede. Não passa pela internet, por nuvem nem por nós |
+| 👤 **Sem conta, sem cadastro** | Nada de e-mail, login ou dados seus |
+| 🔢 **Código que protege a entrada** | Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros |
+| 🗝️ **Chave guardada no cofre** | Nas Chaves do Mac e no Gerenciador de Credenciais do Windows |
+| 🧹 **Nada de histórico** | Textos e imagens nunca são gravados no disco. Arquivos passam por uma pasta temporária, limpa quando você sai do app |
+
+> **Você no controle.** Vai copiar algo que deve ficar só neste computador, como uma senha? Clique em `Pausar`, no menu do ícone. Nada sai até você retomar.
+
+## Tudo o que você copia no dia a dia
 
 | Você copia | O que acontece |
 |---|---|
-| Texto | Chega sozinho, sem formatação (negrito, cores) |
-| Imagem, captura de tela | Chega sozinha, até 50 MB |
-| Arquivos, até 100 MB no total | Chegam sozinhos |
-| Arquivos maiores | Clique em `Receber` no menu do ícone |
-| Pastas | Não vão. Compacte antes, ou copie os arquivos de dentro |
+| Textos, links, recados | Chegam sozinhos, com acentos e emojis |
+| Imagens e capturas de tela | Chegam sozinhas |
+| Fotos, documentos e outros arquivos | Chegam sozinhos, um ou vários de uma vez |
+| Arquivos grandes, acima de 100 MB | Você escolhe a hora: clique em `Receber` no menu do ícone |
 
-## Os avisos que vão aparecer, e o que fazer
+## Funciona no meu computador?
 
-O copypaste ainda não tem assinatura digital, que é paga. Por isso o Windows e o Mac desconfiam dele na primeira vez. É a proteção deles funcionando. **Só continue se você baixou o app desta página.**
+| Sistema | Versão |
+|---|---|
+| **Windows** | Windows 11, de 64 bits |
+| **Mac** | macOS 13 Ventura ou mais novo, em Macs com processador Intel |
+
+## Os avisos do Windows e do Mac
+
+Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. **Confirme só se você baixou o copypaste desta página.**
 
 ### No Windows
 
@@ -43,29 +64,27 @@ O copypaste ainda não tem assinatura digital, que é paga. Por isso o Windows e
 <td width="50%" valign="top">
 <img src="arte/alerta-smartscreen.svg" alt="Aviso azul do Windows" width="100%">
 <br><b>O Windows protegeu o computador</b>
-<br><br>O app não tem assinatura, e o Windows ainda não o conhece.
+<br><br>O Windows ainda não conhece o app.
 <br><br><b>O que fazer:</b> clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.
 </td>
 <td width="50%" valign="top">
 <img src="arte/alerta-firewall.svg" alt="Pergunta do firewall" width="100%">
 <br><b>O firewall pergunta se o app pode usar a rede</b>
-<br><br>O app precisa receber o que vem do outro computador.
+<br><br>É pela rede que chega o que você copia no outro computador.
 <br><br><b>O que fazer:</b> marque só <b>Redes privadas</b> e clique em <b>Permitir</b>.
 </td>
 </tr>
 </table>
-
-O navegador também pode dizer que o arquivo não é baixado com frequência: escolha **Manter**. Se o **Controle Inteligente de Aplicativos** estiver ligado, o Windows 11 pode bloquear o app sem dar opção. Não recomendamos desligar essa proteção só por causa dele.
 
 ### No Mac
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac sobre app sem assinatura" width="100%">
+<img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac, com a seta em OK" width="100%">
 <br><b>O Mac diz que não pode verificar o app</b>
-<br><br>Ele não foi assinado pela Apple.
-<br><br><b>O que fazer:</b> clique em <b>OK</b>, nunca em <b>Mover para o Lixo</b>. Depois, em <b>Ajustes do Sistema</b> › <b>Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.
+<br><br>O Mac confirma com você os apps que vêm de fora da App Store.
+<br><br><b>O que fazer:</b> clique em <b>OK</b>. Depois, em <b>Ajustes do Sistema</b> › <b>Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.
 </td>
 <td width="50%" valign="top">
 <img src="arte/alerta-chaves.svg" alt="Pedido de senha das Chaves" width="100%">
@@ -76,45 +95,18 @@ O navegador também pode dizer que o arquivo não é baixado com frequência: es
 </tr>
 </table>
 
-Outros dois podem aparecer:
-
-- **Itens de início:** o Mac avisa que o copypaste vai abrir junto com o sistema. Para desligar, desmarque `Abrir com o sistema` no menu do ícone.
-- **Rede local**, no macOS 15 ou mais novo: clique em **Permitir**, ou os computadores não se acham.
-
-**A cada versão nova**, os avisos do Mac podem voltar uma vez. Sem assinatura, ele trata cada versão como um app diferente.
-
-### Os avisos do próprio copypaste
-
-Quando algo precisa de atenção, o ícone vira um **!**, e a primeira linha do menu diz o que houve. Os mais comuns:
-
-| No menu | O que fazer |
-|---|---|
-| `Cópia grande demais: não foi enviada` | Textos e imagens vão até 50 MB. Salve em um arquivo e copie o arquivo |
-| `Pastas não são enviadas` | Compacte a pasta, ou copie os arquivos de dentro |
-| `Atualize o copypaste em:` | Instale a mesma versão em todos |
-| `Sem acesso ao cofre do sistema` | Saia do app, abra de novo e permita o acesso às Chaves |
-
-## Segurança
-
-<img src="arte/seguranca.svg" alt="Um Mac e um computador com Windows ligados direto, com um cadeado no caminho" width="100%">
-
-- **Direto entre os seus computadores.** Sem conta e sem servidor: nada passa pela internet.
-- **Criptografado no caminho.** Quem está na mesma rede, fora do seu grupo, não lê o que você copia.
-- **O código vale 2 minutos**, serve uma vez e é cancelado depois de 3 erros.
-- **Sem histórico.** Os arquivos recebidos ficam em uma pasta temporária, esvaziada quando você abre ou sai do app.
-
-> **Atenção com senhas:** tudo o que você copia vai para os computadores do grupo, inclusive senhas. Clique em `Pausar` antes de copiar algo que não deva ir. O app não passou por auditoria de segurança externa.
+O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a **rede local**: clique em **Permitir**. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.
 
 ## Perguntas comuns
 
-<details><summary><b>Funciona no meu computador?</b></summary><br>No Windows 11 de 64 bits e em Macs com processador Intel e macOS 13 ou mais novo. Ainda não testamos em Macs com chip da Apple (M1 em diante).</details>
-<details><summary><b>Os computadores não se acham. E agora?</b></summary><br>Confira se os dois estão na mesma rede, e não em uma rede de visitantes. No Windows, a rede precisa estar como <b>Rede privada</b>, e o copypaste, permitido no firewall. Os dois também precisam da mesma versão do app.</details>
-<details><summary><b>Colei e veio o que estava copiado antes.</b></summary><br>O arquivo ainda estava chegando. Espere um instante e cole de novo.</details>
-<details><summary><b>Posso usar em mais de dois computadores?</b></summary><br>Sim. Pareie cada um com qualquer computador que já esteja no grupo, e ele passa a falar com todos.</details>
-<details><summary><b>Perdi um computador. O que faço?</b></summary><br>Clique em <code>Recomeçar grupo…</code> em um dos que ficaram e pareie os outros de novo com ele.</details>
+<details><summary><b>Preciso digitar o código toda vez?</b></summary><br>Não. Só na primeira vez. Depois, os computadores se conectam sozinhos sempre que estiverem na mesma rede.</details>
+<details><summary><b>Alguém na minha rede consegue ver o que eu copio?</b></summary><br>Tudo viaja criptografado, e só os computadores que você conectou têm a chave para abrir.</details>
+<details><summary><b>Preciso de internet?</b></summary><br>Só para baixar o app. Para usar, basta que os computadores estejam na mesma rede, por Wi-Fi ou cabo.</details>
+<details><summary><b>Como faço para os computadores se acharem?</b></summary><br>Deixe os dois na mesma rede e com o copypaste aberto. No Windows, marque a rede como <b>Rede privada</b> e permita o app no firewall.</details>
+<details><summary><b>Troquei de computador. E agora?</b></summary><br>Clique em <code>Recomeçar grupo…</code> no que ficou com você e conecte o computador novo.</details>
 
 ---
 
-Os aplicativos prontos estão nas [versões publicadas](https://github.com/davifreire87/copypaste-app/releases). O código-fonte não é público. As bibliotecas de terceiros usadas no app e suas licenças estão em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
+[Todas as versões](https://github.com/davifreire87/copypaste-app/releases) · [Licenças das bibliotecas usadas](LICENCAS-DE-TERCEIROS.txt)
 
 <sub>Mac é marca da Apple Inc. Windows é marca da Microsoft. O copypaste não tem ligação com nenhuma das duas.</sub>
