@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://davifreire87.github.io/copypaste-app/"><img src="arte/capa.svg" alt="Desenho em 8 bits: um texto, uma foto e um arquivo saltam de um Mac para um computador com Windows" width="100%"></a>
+  <a href="https://davifreire87.github.io/copypaste-app/"><img src="arte/capa.svg" alt="Desenho em 8 bits: textos, fotos e arquivos saltam de um Mac para um computador com Windows, e do Windows para o Mac" width="100%"></a>
 </p>
 
 <h1 align="center">Copie em um. Cole no outro.</h1>
@@ -33,7 +33,7 @@
 | 👤 **Sem conta, sem cadastro** | Nada de e-mail, login ou dados seus |
 | 🔢 **Código que protege a entrada** | Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros |
 | 🗝️ **Chave guardada no cofre** | Nas Chaves do Mac e no Gerenciador de Credenciais do Windows |
-| 🧹 **Nada de histórico** | Textos e imagens nunca são gravados no disco. Arquivos passam por uma pasta temporária, limpa quando você sai do app |
+| 🧹 **O app não faz histórico** | Textos e imagens nunca são gravados no disco. Arquivos passam por uma pasta temporária, limpa quando você sai do app |
 
 > **Você no controle.** Vai copiar algo que deve ficar só neste computador, como uma senha? Clique em `Pausar`, no menu do ícone. Nada sai até você retomar.
 
@@ -44,7 +44,7 @@
 | Textos, links, recados | Chegam sozinhos, com acentos e emojis |
 | Imagens e capturas de tela | Chegam sozinhas |
 | Fotos, documentos e outros arquivos | Chegam sozinhos, um ou vários de uma vez |
-| Arquivos grandes, acima de 100 MB | Você escolhe a hora: clique em `Receber` no menu do ícone |
+| Arquivos que somam mais de 100 MB | Você escolhe a hora: clique em `Receber` no menu do ícone |
 
 ## Funciona no meu computador?
 
@@ -52,6 +52,22 @@
 |---|---|
 | **Windows** | Windows 11, de 64 bits |
 | **Mac** | macOS 13 Ventura ou mais novo, em Macs com processador Intel |
+
+## Instalar
+
+**No Windows**
+
+1. Baixe o [copypaste.exe](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe) e ponha em uma pasta definitiva.
+2. Abra e confirme os [avisos do Windows](#no-windows).
+3. O ícone aparece perto do relógio. Se estiver atrás da seta **^**, arraste-o para fora dela.
+
+**No Mac**
+
+1. Baixe o [copypaste para Mac](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz), abra o pacote e arraste o app para **Aplicativos**.
+2. Abra e confirme os [avisos do Mac](#no-mac).
+3. O ícone aparece na barra de menus, no alto da tela.
+
+**Para conectar, no primeiro uso:** em um computador, clique no ícone e em `Mostrar código`. No outro, em `Entrar em um grupo…`. Quando o menu mostrar `Conectado:`, está pronto.
 
 ## Os avisos do Windows e do Mac
 
@@ -83,7 +99,7 @@ Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e 
 <td width="50%" valign="top">
 <img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac, com a seta em OK" width="100%">
 <br><b>O Mac diz que não pode verificar o app</b>
-<br><br>O Mac confirma com você os apps que vêm de fora da App Store.
+<br><br>O app vem de fora da App Store, e a Apple ainda não o verificou.
 <br><br><b>O que fazer:</b> clique em <b>OK</b>. Depois, em <b>Ajustes do Sistema</b> › <b>Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.
 </td>
 <td width="50%" valign="top">
@@ -95,7 +111,7 @@ Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e 
 </tr>
 </table>
 
-O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a **rede local**: clique em **Permitir**. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.
+O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a **rede local**, que é por onde os seus computadores se acham: clique em **Permitir**. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.
 
 ## Perguntas comuns
 
