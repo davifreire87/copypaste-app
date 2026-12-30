@@ -4,7 +4,7 @@
 
 <h1 align="center">Copie em um. Cole no outro.</h1>
 
-<p align="center"><b>Do Windows para o Mac e do Mac para o Windows.</b><br>Textos, imagens e arquivos vão direto de um computador seu para o outro, criptografados.</p>
+<p align="center"><b>Do Windows para o Mac e do Mac para o Windows.</b><br>Textos, imagens e arquivos vão direto de um computador seu para o outro, com criptografia pós-quântica.</p>
 
 <p align="center">
   <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe"><b>⬇ Baixar para Windows</b></a>
@@ -28,7 +28,8 @@
 
 | | |
 |---|---|
-| 🔒 **Criptografia de ponta a ponta** | Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise |
+| ⚛️ **Criptografia pós-quântica** | Pronta para a era dos computadores quânticos: ML-KEM-768, o padrão do NIST, somada à X25519 em toda conexão |
+| 🔒 **De ponta a ponta** | Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise |
 | 🏠 **Direto, sem servidor** | Vai pela sua rede. Não passa pela internet, por nuvem nem por nós |
 | 👤 **Sem conta, sem cadastro** | Nada de e-mail, login ou dados seus |
 | 🔢 **Código que protege a entrada** | Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros |
