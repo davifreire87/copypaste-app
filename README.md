@@ -38,19 +38,43 @@ O copypaste ainda não tem assinatura digital, que é paga. Por isso o Windows e
 
 ### No Windows
 
-| | O aviso | Por que aparece | O que fazer |
-|---|---|---|---|
-| <img src="arte/alerta-smartscreen.svg" alt="Aviso azul do Windows" width="220"> | **O Windows protegeu o computador** | O app não tem assinatura, e o Windows ainda não o conhece | Clique em **Mais informações** e em **Executar assim mesmo** |
-| <img src="arte/alerta-firewall.svg" alt="Pergunta do firewall" width="220"> | **O firewall pergunta se o app pode usar a rede** | O app precisa receber o que vem do outro computador | Marque só **Redes privadas** e clique em **Permitir** |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="arte/alerta-smartscreen.svg" alt="Aviso azul do Windows" width="100%">
+<br><b>O Windows protegeu o computador</b>
+<br><br>O app não tem assinatura, e o Windows ainda não o conhece.
+<br><br><b>O que fazer:</b> clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.
+</td>
+<td width="50%" valign="top">
+<img src="arte/alerta-firewall.svg" alt="Pergunta do firewall" width="100%">
+<br><b>O firewall pergunta se o app pode usar a rede</b>
+<br><br>O app precisa receber o que vem do outro computador.
+<br><br><b>O que fazer:</b> marque só <b>Redes privadas</b> e clique em <b>Permitir</b>.
+</td>
+</tr>
+</table>
 
 O navegador também pode dizer que o arquivo não é baixado com frequência: escolha **Manter**. Se o **Controle Inteligente de Aplicativos** estiver ligado, o Windows 11 pode bloquear o app sem dar opção. Não recomendamos desligar essa proteção só por causa dele.
 
 ### No Mac
 
-| | O aviso | Por que aparece | O que fazer |
-|---|---|---|---|
-| <img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac sobre app sem assinatura" width="220"> | **O Mac diz que não pode verificar o app** | Ele não foi assinado pela Apple | Clique em **OK**, nunca em **Mover para o Lixo**. Depois, em **Ajustes do Sistema** › **Privacidade e Segurança**, clique em **Abrir Mesmo Assim** |
-| <img src="arte/alerta-chaves.svg" alt="Pedido de senha das Chaves" width="220"> | **O copypaste quer usar as Chaves** | É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê | Digite a senha do seu usuário e clique em **Permitir Sempre** |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac sobre app sem assinatura" width="100%">
+<br><b>O Mac diz que não pode verificar o app</b>
+<br><br>Ele não foi assinado pela Apple.
+<br><br><b>O que fazer:</b> clique em <b>OK</b>, nunca em <b>Mover para o Lixo</b>. Depois, em <b>Ajustes do Sistema</b> › <b>Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.
+</td>
+<td width="50%" valign="top">
+<img src="arte/alerta-chaves.svg" alt="Pedido de senha das Chaves" width="100%">
+<br><b>O copypaste quer usar as Chaves</b>
+<br><br>É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê.
+<br><br><b>O que fazer:</b> digite a senha do seu usuário e clique em <b>Permitir Sempre</b>.
+</td>
+</tr>
+</table>
 
 Outros dois podem aparecer:
 
