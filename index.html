@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>copypaste</title>
+<meta name="description" content="Copie no Mac e cole no Windows, e vice-versa. Texto, imagens e arquivos, direto entre os seus computadores.">
+<meta property="og:title" content="copypaste">
+<meta property="og:description" content="Copie no Mac e cole no Windows, e vice-versa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://davifreire87.github.io/copypaste-app/">
+<meta property="og:image" content="https://davifreire87.github.io/copypaste-app/arte/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="arte/icone.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Figtree;src:url(arte/fonte/figtree.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071530);--ink:light-dark(#0b1f44,#eaf1ff);--fraco:light-dark(#43557a,#a9bce0);--campo:light-dark(#e6f0ff,#0d2350);--linha:light-dark(#c3d6f5,#24427d);--azul:light-dark(#1f6feb,#1a5fd0);--link:light-dark(#1557c0,#8fbaff);--sol:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(40px,6vw,84px) max(5vw,18px)}
+section>*,header>*:not(.cena),footer>*{max-width:1180px;margin-inline:auto}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,68px)}h2{font-size:clamp(30px,3.8vw,46px)}h3{font-size:21px;line-height:1.25}
+a{color:var(--link)}:focus-visible{outline:3px solid var(--sol);outline-offset:3px;border-radius:4px}
+header{--azul:#1f6feb;background:linear-gradient(#1f6feb calc(100% - min(1280px,100vw - 2*max(5vw,18px))*.075),#1457cf 0);color:#fff;padding-block:18px 0}
+header a{color:#fff}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+nav a:first-child{gap:10px;font-size:21px;font-weight:800;margin-right:auto}nav img{display:block}
+.abre{padding-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.abre p{font-size:clamp(18px,1.7vw,21px)}
+.baixar{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.baixar a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--sol);color:#0b1f44;font-weight:700;text-decoration:none}
+.baixar a:hover{background:#ffe07a}
+.cena{display:block;width:100%;max-width:1280px;height:auto;margin-top:clamp(20px,3vw,40px)}img{max-width:100%}
+.passos{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.passos h3,.duas h3{margin-bottom:6px}.passos p{color:var(--fraco)}
+.larga{display:block;width:100%;height:auto;margin-top:32px}
+.alertas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:28px}.alertas img{display:block;width:100%;max-width:430px;height:auto;margin-bottom:16px}.alertas h4{margin:0 0 6px;font-size:19px;line-height:1.3}.alertas p+p{margin-top:8px}
+.sistema{margin-top:44px;padding-top:16px;border-top:2px solid var(--ink)}.intro{margin-top:14px;max-width:70ch}
+.campo{background:var(--campo)}
+.vai{margin-top:32px;border-top:2px solid var(--ink)}
+.vai div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr);gap:4px 32px;padding:18px 0;border-bottom:1px solid var(--linha)}
+.vai dt{font-weight:700;font-size:21px;line-height:1.3}.vai dd{color:var(--fraco)}.vai strong{color:var(--ink)}
+.azul{background:#1457cf;color:#fff}.azul a{color:#fff}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;margin-top:32px}
+.azul .duas p{color:#e3edff}
+.nota{margin-top:36px;padding:20px 24px;border-radius:14px;background:#0b1f44;color:#fff}
+.instalar ol{padding-left:1.3em;margin-top:10px}.instalar li{margin-bottom:10px;padding-left:4px}.instalar li::marker{font-weight:800;color:var(--link)}
+details{border-bottom:1px solid var(--linha)}summary{padding:18px 0;min-height:44px;font-weight:700;font-size:19px;cursor:pointer}details p{padding:0 0 20px;color:var(--fraco);max-width:70ch}
+.perguntas{margin-top:24px}
+footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}footer p+p{margin-top:8px}
+@media(max-width:820px){.abre,.passos,.duas,.vai div,.alertas{grid-template-columns:minmax(0,1fr)}nav a:first-child{width:100%}nav{gap:0 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Seções"><a href="#topo"><img src="arte/icone.svg" alt="" width="34" height="34">copypaste</a><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#instalar">Instalar</a><a href="#avisos">Avisos</a><a href="#perguntas">Perguntas</a></nav>
+<div class="abre" id="topo"><h1>Copie no Mac. Cole no Windows.</h1>
+<div><p>E vice-versa. O copypaste leva textos, imagens e arquivos direto de um computador seu para o outro, pela rede da sua casa.</p>
+<div class="baixar"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Baixar para Windows</a><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixar para Mac</a></div></div></div>
+<img class="cena" src="arte/capa.svg" width="1280" height="608" alt="Desenho em 8 bits: um texto, uma foto e um arquivo saltam de um Mac, onde se tecla Cmd C, para um computador com Windows, onde se tecla Ctrl V.">
+</header>
+<main>
+<section id="como"><h2>Você já sabe usar</h2>
+<img class="larga" src="arte/passos.svg" width="1440" height="304" alt="">
+<ol class="passos">
+<li><h3>Abra nos dois computadores</h3><p>Só aparece um ícone, perto do relógio no Windows e no alto da tela no Mac. Os computadores se acham sozinhos.</p></li>
+<li><h3>Digite o código, uma vez só</h3><p>Em um, clique no ícone e em <em>Mostrar código</em>. No outro, em <em>Entrar em um grupo…</em>. Eles passam a confiar um no outro.</p></li>
+<li><h3>Copie em um, cole no outro</h3><p>Com os atalhos de sempre. O app nunca cola por você: o conteúdo só fica pronto.</p></li>
+</ol></section>
+<section class="campo"><h2>O que vai de um para o outro</h2>
+<dl class="vai">
+<div><dt>Textos</dt><dd><strong>Chegam sozinhos.</strong> Vão sem formatação, como negrito e cores.</dd></div>
+<div><dt>Imagens e capturas de tela</dt><dd><strong>Chegam sozinhas</strong>, até 50 MB.</dd></div>
+<div><dt>Arquivos até 100 MB</dt><dd><strong>Chegam sozinhos.</strong> Vale a soma, se você copiar vários.</dd></div>
+<div><dt>Arquivos maiores</dt><dd><strong>Com um clique.</strong> O menu do ícone mostra <em>Receber</em>, com a quantidade e o tamanho.</dd></div>
+<div><dt>Pastas</dt><dd><strong>Não vão.</strong> Copie os arquivos de dentro dela, ou compacte a pasta antes.</dd></div>
+</dl></section>
+<section class="azul" id="seguranca"><h2>Fica entre os seus computadores</h2>
+<img class="larga" src="arte/seguranca.svg" width="1280" height="352" alt="Desenho em 8 bits: um Mac e um computador com Windows ligados direto, com um cadeado no caminho.">
+<div class="duas">
+<div><h3>Sem conta e sem servidor</h3><p>O conteúdo vai direto de um aparelho para o outro. Ele não passa pela internet nem por nós.</p></div>
+<div><h3>Criptografado no caminho</h3><p>Quem está na mesma rede, mas fora do seu grupo, não lê o que você copia nem envia nada para você.</p></div>
+<div><h3>Código que não se adivinha</h3><p>Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros.</p></div>
+<div><h3>Sem histórico</h3><p>O app não guarda o que você copiou. Arquivos recebidos ficam em uma pasta temporária, esvaziada quando você abre ou sai do app.</p></div>
+</div>
+<p class="nota"><strong>Atenção com senhas:</strong> tudo o que você copia vai para os aparelhos do grupo, inclusive senhas. Clique em <em>Pausar</em> antes de copiar algo que não deva ir. O app não passou por auditoria de segurança externa.</p></section>
+<section id="instalar"><h2>Instale em poucos minutos</h2>
+<div class="duas instalar">
+<div><h3>No Windows</h3><ol><li><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Baixe o copypaste.exe</a> e ponha em uma pasta definitiva.</li><li>Abra. O Windows mostra dois avisos, <a href="#avisos">explicados abaixo</a>.</li><li>O ícone aparece perto do relógio, às vezes atrás da seta <strong>^</strong>. Arraste-o para fora dela.</li></ol></div>
+<div><h3>No Mac</h3><ol><li><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixe o copypaste para Mac</a>, abra o pacote e arraste o app para <strong>Aplicativos</strong>.</li><li>Abra. O Mac vai barrá-lo na primeira vez: <a href="#avisos">veja como liberar</a>.</li><li>O ícone aparece na barra de menus, no alto da tela.</li></ol></div>
+</div></section>
+<section class="campo" id="avisos"><h2>Os avisos que vão aparecer</h2>
+<p class="intro">O copypaste ainda não tem assinatura digital, que é paga. Por isso o Windows e o Mac desconfiam dele na primeira vez. É a proteção deles funcionando. <strong>Só continue se você baixou o app desta página.</strong></p>
+<h3 class="sistema">No Windows</h3>
+<div class="alertas">
+<div><img src="arte/alerta-smartscreen.svg" width="688" height="400" alt=""><h4>O Windows protegeu o computador</h4><p>Aparece porque o Windows ainda não conhece o app. Clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</p></div>
+<div><img src="arte/alerta-firewall.svg" width="688" height="400" alt=""><h4>O firewall pergunta sobre a rede</h4><p>O app precisa receber o que vem do outro computador. Marque só <strong>Redes privadas</strong> e clique em <strong>Permitir</strong>.</p></div>
+</div>
+<p class="intro">O navegador também pode dizer que o arquivo não é baixado com frequência: escolha <strong>Manter</strong>. Se o <strong>Controle Inteligente de Aplicativos</strong> estiver ligado, o Windows 11 pode bloquear o app sem dar opção. Não recomendamos desligar essa proteção só por causa dele.</p>
+<h3 class="sistema">No Mac</h3>
+<div class="alertas">
+<div><img src="arte/alerta-gatekeeper.svg" width="688" height="400" alt=""><h4>O Mac não pode verificar o app</h4><p>Clique em <strong>OK</strong>, nunca em <strong>Mover para o Lixo</strong>. Depois, em <strong>Ajustes do Sistema</strong>, <strong>Privacidade e Segurança</strong>, clique em <strong>Abrir Mesmo Assim</strong>.</p></div>
+<div><img src="arte/alerta-chaves.svg" width="688" height="400" alt=""><h4>O copypaste quer usar as Chaves</h4><p>É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê. Digite a senha do seu usuário e clique em <strong>Permitir Sempre</strong>.</p></div>
+</div>
+<p class="intro">O Mac também avisa que o app vai abrir com o sistema, o que você desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a <strong>rede local</strong>: permita, ou os computadores não se acham. A cada versão nova, os avisos do Mac podem voltar uma vez, porque sem assinatura ele trata cada versão como um app diferente.</p>
+<h3 class="sistema">Do próprio copypaste</h3>
+<p class="intro">Quando algo precisa de atenção, o ícone vira um <strong>!</strong>, e a primeira linha do menu diz o que houve.</p>
+</section>
+<section id="perguntas"><h2>Perguntas comuns</h2>
+<div class="perguntas">
+<details><summary>Funciona no meu computador?</summary><p>No Windows 11 de 64 bits e em Macs com processador Intel e macOS 13 ou mais novo. Ainda não testamos em Macs com chip da Apple (M1 em diante).</p></details>
+<details><summary>Os computadores não se acham. E agora?</summary><p>Confira se os dois estão na mesma rede, e não em uma rede de visitantes. No Windows, a rede precisa estar como <strong>Rede privada</strong>, e o copypaste, permitido no firewall. Os dois também precisam ter a mesma versão do app.</p></details>
+<details><summary>Colei e veio o que estava copiado antes.</summary><p>O arquivo ainda estava chegando. Espere um instante e cole de novo. O menu do ícone mostra quanto falta.</p></details>
+<details><summary>Posso usar em mais de dois computadores?</summary><p>Sim. Pareie cada um com qualquer computador que já esteja no grupo, e ele passa a falar com todos.</p></details>
+<details><summary>Perdi um computador. O que faço?</summary><p>Clique em <strong>Recomeçar grupo…</strong> em um dos que ficaram e pareie os outros de novo com ele. O perdido fica de fora.</p></details>
+<details><summary>Funciona com um computador em casa e outro na rua?</summary><p>Não. Os dois precisam estar na mesma rede local.</p></details>
+</div></section>
+</main>
+<footer><p><strong>copypaste</strong> · <a href="https://github.com/davifreire87/copypaste-app/releases">Versões</a> · <a href="https://github.com/davifreire87/copypaste-app">GitHub</a> · <a href="https://github.com/davifreire87/copypaste-app/blob/main/LICENCAS-DE-TERCEIROS.txt">Licenças das bibliotecas</a></p>
+<p>Mac é marca da Apple Inc. Windows é marca da Microsoft. O copypaste não tem ligação com nenhuma das duas.</p></footer>
+</body>
+</html>
