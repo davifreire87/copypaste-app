@@ -99,7 +99,7 @@ Na primeira vez que você abre um app que eles ainda não conhecem, o Windows e 
 <td width="50%" valign="top">
 <img src="arte/alerta-gatekeeper.svg" alt="Aviso do Mac, com a seta em OK" width="100%">
 <br><b>O Mac diz que não pode verificar o app</b>
-<br><br>O app vem de fora da App Store, e a Apple ainda não o verificou.
+<br><br>O Mac confirma com você os apps que você baixa da internet.
 <br><br><b>O que fazer:</b> clique em <b>OK</b>. Depois, em <b>Ajustes do Sistema</b> › <b>Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.
 </td>
 <td width="50%" valign="top">
