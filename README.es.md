@@ -100,10 +100,10 @@ La primera vez que abres una app descargada de internet, Windows y el Mac piden 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="arte/alerta-gatekeeper.es.svg" alt="Aviso del Mac, con la flecha en OK" width="100%">
+<img src="arte/alerta-gatekeeper.es.svg" alt="Aviso del Mac, con la flecha en Listo" width="100%">
 <br><b>El Mac dice que no puede verificar la app</b>
 <br><br>El Mac confirma contigo las apps que descargas de internet.
-<br><br><b>Qué hacer:</b> haz clic en <b>OK</b>. Después, en <b>Ajustes del Sistema</b> › <b>Privacidad y seguridad</b>, haz clic en <b>Abrir igualmente</b>.
+<br><br><b>Qué hacer:</b> haz clic en <b>Listo</b> (o <b>Aceptar</b>). Después, en <b>Ajustes del Sistema</b> › <b>Privacidad y seguridad</b>, haz clic en <b>Abrir igualmente</b>.
 </td>
 <td width="50%" valign="top">
 <img src="arte/alerta-chaves.es.svg" alt="Petición de contraseña del llavero" width="100%">

@@ -100,10 +100,10 @@ The first time you open an app downloaded from the internet, Windows and the Mac
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="arte/alerta-gatekeeper.svg" alt="Mac warning, with the arrow on OK" width="100%">
+<img src="arte/alerta-gatekeeper.svg" alt="Mac warning, with the arrow on Done" width="100%">
 <br><b>The Mac says it can't verify the app</b>
 <br><br>The Mac checks with you about apps you download from the internet.
-<br><br><b>What to do:</b> click <b>OK</b>. Then, in <b>System Settings</b> › <b>Privacy &amp; Security</b>, click <b>Open Anyway</b>.
+<br><br><b>What to do:</b> click <b>Done</b> (or <b>OK</b>). Then, in <b>System Settings</b> › <b>Privacy &amp; Security</b>, click <b>Open Anyway</b>.
 </td>
 <td width="50%" valign="top">
 <img src="arte/alerta-chaves.svg" alt="Keychain password prompt" width="100%">
