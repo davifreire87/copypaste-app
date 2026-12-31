@@ -51,7 +51,7 @@
 
 | Sistema | Versão |
 |---|---|
-| **Windows** | Windows 10 ou mais novo, em qualquer processador: [64 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe), [32 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-32bits.exe) ou [ARM](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-arm64.exe) |
+| **Windows** | Windows 10 ou mais novo, em [64 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe) ou [32 bits](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-32bits.exe) |
 | **Mac** | macOS 13 Ventura ou mais novo, em Macs com Intel ou com chip da Apple (M1 em diante) |
 
 ## Instalar
