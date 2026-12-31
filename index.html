@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>copypaste</title>
-<meta name="description" content="Copie em um computador e cole no outro, do Windows para o Mac e do Mac para o Windows. Com criptografia pós-quântica, sem conta e sem servidor.">
+<meta name="description" data-content="descricao" content="Copy on one computer and paste on the other, with the same system or different ones. With post-quantum cryptography, no account and no server.">
 <meta property="og:title" content="copypaste">
-<meta property="og:description" content="Copie em um, cole no outro. Do Windows para o Mac e do Mac para o Windows, com criptografia.">
+<meta property="og:description" data-content="previa" content="Copy on one, paste on the other. Between your computers, with the same system or different ones, encrypted.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://davifreire87.github.io/copypaste-app/">
 <meta property="og:image" content="https://davifreire87.github.io/copypaste-app/arte/capa.png">
@@ -34,6 +34,11 @@ nav a:first-child{gap:10px;font-size:21px;font-weight:800;margin-right:auto}nav 
 .baixar{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .baixar a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--sol);color:#0b1f44;font-weight:700;text-decoration:none}
 .baixar a:hover{background:#ffe07a}
+.globo,#idiomas button{font:inherit;cursor:pointer;border:0;border-radius:8px;min-height:44px;min-width:44px}
+.globo{background:none;font-size:22px}.globo[hidden]{display:none}
+#idiomas{position:absolute;inset:66px max(5vw,18px,50vw - 590px) auto auto;margin:0;padding:6px;border:2px solid var(--linha);border-radius:12px;background:var(--bg);color:var(--ink)}
+#idiomas button{display:block;width:100%;padding:0 16px 0 34px;position:relative;text-align:left;background:none;color:inherit}
+#idiomas button:hover{background:var(--campo)}#idiomas [aria-current]{font-weight:800}#idiomas [aria-current]::before{content:"✓";position:absolute;left:12px}
 .cena{display:block;width:100%;max-width:1280px;height:auto;margin-top:clamp(20px,3vw,40px)}img{max-width:100%}
 .passos{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
 .passos h3,.duas h3{margin-bottom:6px}.passos p{color:var(--fraco)}
@@ -55,80 +60,300 @@ details .vai{margin:0 0 16px}
 details{border-bottom:1px solid var(--linha)}summary{padding:18px 0;min-height:44px;font-weight:700;font-size:19px;cursor:pointer}details p{padding:0 0 20px;color:var(--fraco);max-width:70ch}
 .perguntas{margin-top:24px}
 footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}footer p+p{margin-top:8px}
-@media(max-width:820px){.abre,.passos,.duas,.vai div,.alertas,.blocos{grid-template-columns:minmax(0,1fr)}nav a:first-child{width:100%}nav{gap:0 18px}}
+@media(max-width:820px){.abre,.passos,.duas,.vai div,.alertas,.blocos{grid-template-columns:minmax(0,1fr)}nav a:first-child{width:calc(100% - 62px)}nav{gap:0 18px;position:relative}.globo{position:absolute;top:0;right:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header>
-<nav aria-label="Seções"><a href="#topo"><img src="arte/icone.svg" alt="" width="34" height="34">copypaste</a><a href="#seguranca">Segurança</a><a href="#instalar">Instalar</a><a href="#avisos">Avisos</a><a href="#perguntas">Perguntas</a></nav>
-<div class="abre" id="topo"><h1>Copie em um.<br>Cole no outro.</h1>
-<div><p>Do Windows para o Mac e do Mac para o Windows. Textos, imagens e arquivos vão direto de um computador seu para o outro, com criptografia pós-quântica.</p>
-<div class="baixar"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Baixar para Windows</a><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixar para Mac</a></div>
-<p class="compat">Windows 10 ou mais novo · macOS 13 ou mais novo, em qualquer Mac<br>Windows de 32 bits: <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-32bits.exe">baixe aqui</a></p></div></div>
-<img class="cena" src="arte/capa.svg" width="1280" height="608" alt="Desenho em 8 bits: textos, fotos e arquivos saltam de um Mac para um computador com Windows, e do Windows para o Mac.">
+<nav data-label="secoes" aria-label="Sections"><a href="#topo"><img src="arte/icone.svg" alt="" width="34" height="34">copypaste</a><a href="#seguranca" data-t="menu_seguranca">Security</a><a href="#instalar" data-t="menu_instalar">Install</a><a href="#avisos" data-t="menu_avisos">Prompts</a><a href="#perguntas" data-t="menu_perguntas">Questions</a><button type="button" class="globo" popovertarget="idiomas" data-label="idioma" aria-label="Language" hidden><span aria-hidden="true">🌐</span></button>
+<div id="idiomas" popover><button type="button" data-lang="pt" lang="pt-BR">Português</button><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div></nav>
+<div class="abre" id="topo"><h1 data-t="titulo">Copy on one.<br>Paste on the other.</h1>
+<div><p data-t="frase">Share what you copy between your computers, whether they run the same system or different ones. Text, images and files go straight from one to the other, with post-quantum cryptography.</p>
+<div class="baixar"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe" data-t="baixar_windows">Download for Windows</a><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz" data-t="baixar_mac">Download for Mac</a></div>
+<p class="compat" data-t="compat">Windows 10 or later · macOS 13 or later, on any Mac</p></div></div>
+<img class="cena" src="arte/capa.svg" width="1280" height="608" data-alt="capa" alt="8-bit drawing: text, photos and files jump from a Mac to a Windows computer, and from Windows to the Mac.">
 </header>
 <main>
-<section id="como"><h2>Você já sabe usar</h2>
-<img class="larga" src="arte/passos.svg" width="1440" height="304" alt="">
+<section id="como"><h2 data-t="como">You already know how to use it</h2>
+<img class="larga" src="arte/passos.svg" data-desenho="passos" width="1440" height="304" alt="">
 <ol class="passos">
-<li><h3>Abra nos dois</h3><p>Só aparece um ícone, perto do relógio no Windows e no alto da tela no Mac. Os computadores se acham sozinhos.</p></li>
-<li><h3>Conecte uma vez só</h3><p>No primeiro uso, um mostra um código de 6 números e você digita no outro. Depois eles se conectam sozinhos, sem código.</p></li>
-<li><h3>Copie e cole</h3><p>Com os atalhos de sempre, nos dois sentidos. O que você copia em um já fica pronto para colar no outro.</p></li>
+<li><h3 data-t="passo1">Open it on both</h3><p data-t="passo1_texto">Just an icon appears, near the clock on Windows and at the top of the screen on a Mac. The computers find each other on their own.</p></li>
+<li><h3 data-t="passo2">Connect just once</h3><p data-t="passo2_texto">The first time, one shows a 6-digit code and you type it on the other. After that they connect on their own, with no code.</p></li>
+<li><h3 data-t="passo3">Copy and paste</h3><p data-t="passo3_texto">With the usual shortcuts, in both directions. What you copy on one is ready to paste on the other.</p></li>
 </ol></section>
-<section class="azul" id="seguranca"><h2>Seguro do começo ao fim</h2>
-<p class="intro">O que você copia é seu. Por isso o copypaste foi feito para que só os seus computadores consigam ler.</p>
-<img class="larga" src="arte/seguranca.svg" width="1280" height="352" alt="Desenho em 8 bits: um Mac e um computador com Windows ligados direto, com um cadeado no caminho.">
+<section class="azul" id="seguranca"><h2 data-t="seguro">Secure from start to finish</h2>
+<p class="intro" data-t="seguro_intro">What you copy is yours. That is why copypaste is built so that only your computers can read it.</p>
+<img class="larga" src="arte/seguranca.svg" width="1280" height="352" data-alt="ligados" alt="8-bit drawing: a Mac and a Windows computer linked directly, with a padlock on the way.">
 <div class="blocos">
-<div><h3>Criptografia pós-quântica</h3><p>Pronta para a era dos computadores quânticos: ML-KEM-768, o padrão do NIST, somada à criptografia X25519 em toda conexão.</p></div>
-<div><h3>De ponta a ponta</h3><p>Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise.</p></div>
-<div><h3>Direto, sem servidor nem conta</h3><p>O conteúdo vai pela sua rede, sem passar pela internet, por nuvem nem por nós. Sem e-mail e sem login.</p></div>
-<div><h3>Código que protege a entrada</h3><p>Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros. Só entra quem você deixar.</p></div>
-<div><h3>Chave guardada no cofre</h3><p>A chave do seu grupo fica nas Chaves do Mac e no Gerenciador de Credenciais do Windows, nunca em um arquivo solto.</p></div>
-<div><h3>O app não faz histórico</h3><p>Textos e imagens nunca são gravados no disco. Arquivos passam por uma pasta temporária, limpa quando você sai do app. Senhas que o seu gerenciador marca como secretas também ficam fora do histórico do Windows.</p></div>
+<div><h3 data-t="pq">Post-quantum cryptography</h3><p data-t="pq_texto">Ready for the age of quantum computers: ML-KEM-768, the NIST standard, added to X25519 encryption on every connection.</p></div>
+<div><h3 data-t="ponta">End to end</h3><p data-t="ponta_texto">Everything leaves one computer encrypted and is only opened on the other, with ChaCha20-Poly1305 and the Noise protocol.</p></div>
+<div><h3 data-t="direto">Direct, no server, no account</h3><p data-t="direto_texto">Your content travels over your network, never through the internet, a cloud or us. No email, no login.</p></div>
+<div><h3 data-t="codigo">A code that guards the door</h3><p data-t="codigo_texto">Valid for 2 minutes, works once and is canceled after 3 mistakes. Only those you let in get in.</p></div>
+<div><h3 data-t="cofre">Key kept in the vault</h3><p data-t="cofre_texto">Your group's key stays in the Mac Keychain and in Windows Credential Manager, never in a loose file.</p></div>
+<div><h3 data-t="historico">The app keeps no history</h3><p data-t="historico_texto">Text and images are never written to disk. Files go through a temporary folder, cleared when you quit the app. Passwords your manager marks as secret also stay out of the Windows history.</p></div>
 </div>
-<p class="nota"><strong>Você no controle.</strong> Vai copiar algo que deve ficar só neste computador, como uma senha? Clique em <em>Pausar</em>, no menu do ícone. Nada sai até você retomar.</p></section>
-<section><h2>Tudo o que você copia no dia a dia</h2>
+<p class="nota" data-t="controle"><strong>You're in control.</strong> About to copy something that should stay on this computer, like a password? Click <em>Pause</em> in the icon's menu. Nothing leaves until you resume.</p></section>
+<section><h2 data-t="dia">Everything you copy day to day</h2>
 <dl class="vai">
-<div><dt>Textos</dt><dd><strong>Chegam sozinhos.</strong> Links, endereços, recados, códigos, com acentos e emojis.</dd></div>
-<div><dt>Imagens e capturas de tela</dt><dd><strong>Chegam sozinhas</strong>, prontas para colar.</dd></div>
-<div><dt>Fotos, documentos e outros arquivos</dt><dd><strong>Chegam sozinhos</strong>, um ou vários de uma vez.</dd></div>
-<div><dt>Arquivos que somam mais de 100 MB</dt><dd><strong>Você escolhe a hora.</strong> Clique em <em>Receber</em>, no menu do ícone, e acompanhe a porcentagem.</dd></div>
+<div><dt data-t="textos">Text</dt><dd data-t="textos_como"><strong>Arrives on its own.</strong> Links, addresses, notes, codes, with accents and emoji.</dd></div>
+<div><dt data-t="imagens">Images and screenshots</dt><dd data-t="imagens_como"><strong>Arrive on their own</strong>, ready to paste.</dd></div>
+<div><dt data-t="arquivos">Photos, documents and other files</dt><dd data-t="arquivos_como"><strong>Arrive on their own</strong>, one or several at once.</dd></div>
+<div><dt data-t="grandes">Files adding up to more than 100 MB</dt><dd data-t="grandes_como"><strong>You pick the moment.</strong> Click <em>Receive</em> in the icon's menu and follow the percentage.</dd></div>
 </dl></section>
-<section class="campo" id="instalar"><h2>Instale em poucos minutos</h2>
+<section class="campo" id="instalar"><h2 data-t="instale">Install in a few minutes</h2>
 <div class="duas instalar">
-<div><h3>No Windows</h3><ol><li><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Baixe o copypaste.exe</a> e ponha em uma pasta definitiva.</li><li>Abra e confirme os <a href="#avisos">dois avisos do Windows</a>.</li><li>O ícone aparece perto do relógio. Se estiver atrás da seta <strong>^</strong>, arraste-o para fora dela.</li></ol></div>
-<div><h3>No Mac</h3><ol><li><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixe o copypaste para Mac</a>, abra o pacote e arraste o app para <strong>Aplicativos</strong>.</li><li>Abra e confirme os <a href="#avisos">avisos do Mac</a>.</li><li>O ícone aparece na barra de menus, no alto da tela.</li></ol></div>
+<div><h3 data-t="no_windows">On Windows</h3><ol><li data-t="win1"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Download copypaste.exe</a> and put it in a permanent folder.</li><li data-t="win2">Open it and confirm the <a href="#avisos">two Windows prompts</a>.</li><li data-t="win3">The icon appears near the clock. If it is behind the <strong>^</strong> arrow, drag it out.</li></ol></div>
+<div><h3 data-t="no_mac">On Mac</h3><ol><li data-t="mac1"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Download copypaste for Mac</a>, open the package and drag the app to <strong>Applications</strong>.</li><li data-t="mac2">Open it and confirm the <a href="#avisos">Mac prompts</a>.</li><li data-t="mac3">The icon appears in the menu bar, at the top of the screen.</li></ol></div>
 </div>
-<h3 class="sistema">Para conectar, no primeiro uso</h3>
-<p class="intro">Em um computador, clique no ícone e em <em>Mostrar código</em>. No outro, em <em>Entrar em um grupo…</em>. Quando o menu mostrar <em>Conectado:</em>, está pronto.</p></section>
-<section id="avisos"><h2>Os avisos do Windows e do Mac</h2>
-<p class="intro">Na primeira vez que você abre um app baixado da internet, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. <strong>Confirme só se você baixou o copypaste desta página.</strong></p>
-<h3 class="sistema">No Windows</h3>
+<h3 class="sistema" data-t="conectar">To connect, the first time</h3>
+<p class="intro" data-t="conectar_texto">On one computer, click the icon and then <em>Show code</em>. On the other, <em>Join a group…</em>. When the menu shows <em>Connected:</em>, you're ready.</p></section>
+<section id="avisos"><h2 data-t="avisos">The Windows and Mac prompts</h2>
+<p class="intro" data-t="avisos_intro">The first time you open an app downloaded from the internet, Windows and the Mac ask you to confirm. That's their protection at work. <strong>Confirm only if you downloaded copypaste from this page.</strong></p>
+<h3 class="sistema" data-t="no_windows">On Windows</h3>
 <div class="alertas">
-<div><img src="arte/alerta-smartscreen.svg" width="688" height="400" alt=""><h4>O Windows protegeu o computador</h4><p>O Windows confirma com você os apps novos que você baixa da internet. Clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</p></div>
-<div><img src="arte/alerta-firewall.svg" width="688" height="400" alt=""><h4>O firewall pergunta sobre a rede</h4><p>É por ela que chega o que você copia no outro computador. Marque só <strong>Redes privadas</strong> e clique em <strong>Permitir</strong>.</p></div>
+<div><img src="arte/alerta-smartscreen.svg" data-desenho="alerta-smartscreen" width="688" height="400" alt=""><h4 data-t="smart">Windows protected your PC</h4><p data-t="smart_texto">Windows checks with you about new apps you download from the internet. Click <strong>More info</strong> and then <strong>Run anyway</strong>.</p></div>
+<div><img src="arte/alerta-firewall.svg" data-desenho="alerta-firewall" width="688" height="400" alt=""><h4 data-t="firewall">The firewall asks about the network</h4><p data-t="firewall_texto">It's how what you copy on the other computer arrives. Check only <strong>Private networks</strong> and click <strong>Allow</strong>.</p></div>
 </div>
-<h3 class="sistema">No Mac</h3>
+<h3 class="sistema" data-t="no_mac">On Mac</h3>
 <div class="alertas">
-<div><img src="arte/alerta-gatekeeper.svg" width="688" height="400" alt=""><h4>O Mac não pode verificar o app</h4><p>O Mac confirma com você os apps que você baixa da internet. Clique em <strong>OK</strong>. Depois, em <strong>Ajustes do Sistema</strong>, <strong>Privacidade e Segurança</strong>, clique em <strong>Abrir Mesmo Assim</strong>.</p></div>
-<div><img src="arte/alerta-chaves.svg" width="688" height="400" alt=""><h4>O copypaste quer usar as Chaves</h4><p>É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê. Digite a senha do seu usuário e clique em <strong>Permitir Sempre</strong>.</p></div>
+<div><img src="arte/alerta-gatekeeper.svg" data-desenho="alerta-gatekeeper" width="688" height="400" alt=""><h4 data-t="gate">The Mac can't verify the app</h4><p data-t="gate_texto">The Mac checks with you about apps you download from the internet. Click <strong>OK</strong>. Then, in <strong>System Settings</strong>, <strong>Privacy &amp; Security</strong>, click <strong>Open Anyway</strong>.</p></div>
+<div><img src="arte/alerta-chaves.svg" data-desenho="alerta-chaves" width="688" height="400" alt=""><h4 data-t="chaves">copypaste wants to use the Keychain</h4><p data-t="chaves_texto">It's the Mac's vault, where your group's key is kept. The Mac is the one asking for the password, and the app never sees it. Type your user password and click <strong>Always Allow</strong>.</p></div>
 </div>
-<p class="intro">O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a <strong>rede local</strong>, que é por onde os seus computadores se acham: clique em <strong>Permitir</strong>. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.</p></section>
-<section class="campo" id="perguntas"><h2>Perguntas comuns</h2>
+<p class="intro" data-t="avisos_fim">The Mac also tells you the app will open at startup, which you turn on and off in the icon's menu. On macOS 15 or later, it asks about the <strong>local network</strong>, which is how your computers find each other: click <strong>Allow</strong>. When you install a new version, the Mac may ask for these confirmations again.</p></section>
+<section class="campo" id="perguntas"><h2 data-t="perguntas">Common questions</h2>
 <div class="perguntas">
-<details open><summary>Funciona no meu computador?</summary>
-<dl class="vai"><div><dt>Windows</dt><dd><strong>Windows 10 ou mais novo</strong>, em <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64 bits</a> ou <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-32bits.exe">32 bits</a></dd></div><div><dt>Mac</dt><dd><strong>macOS 13 Ventura ou mais novo</strong>, em Macs com Intel ou com chip da Apple (M1 em diante)</dd></div></dl>
-<p>Para conferir no Mac, abra o menu Apple e clique em <strong>Sobre Este Mac</strong>. No Windows, abra <strong>Configurações</strong>, <strong>Sistema</strong>, <strong>Sobre</strong>: o processador aparece em <strong>Tipo de sistema</strong>.</p></details>
-<details><summary>Preciso digitar o código toda vez?</summary><p>Não. Só na primeira vez. Depois, os computadores se reconhecem e se conectam sozinhos sempre que estiverem na mesma rede.</p></details>
-<details><summary>Funciona nos dois sentidos?</summary><p>Sim. Copie no Windows e cole no Mac, ou copie no Mac e cole no Windows. Não precisa escolher nem mudar nada.</p></details>
-<details><summary>Alguém na minha rede consegue ver o que eu copio?</summary><p>Tudo viaja criptografado, e só os computadores que você conectou têm a chave para abrir.</p></details>
-<details><summary>Preciso de internet?</summary><p>Só para baixar o app. Para usar, basta que os computadores estejam na mesma rede, por Wi-Fi ou cabo.</p></details>
-<details><summary>Como faço para os computadores se acharem?</summary><p>Deixe os dois na mesma rede e com o copypaste aberto. No Windows, marque a rede como <strong>Rede privada</strong> e permita o app no firewall.</p></details>
-<details><summary>Troquei de computador. E agora?</summary><p>Clique em <strong>Recomeçar grupo…</strong> no que ficou com você. O grupo começa do zero, com uma chave nova, e você conecta o computador novo.</p></details>
+<details open><summary data-t="p_meu">Does it work on my computer?</summary>
+<dl class="vai"><div><dt>Windows</dt><dd data-t="r_windows"><strong>Windows 10 or later</strong>, <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64-bit</a></dd></div><div><dt>Mac</dt><dd data-t="r_mac"><strong>macOS 13 Ventura or later</strong>, on Macs with Intel or Apple silicon (M1 onwards)</dd></div></dl>
+<p data-t="r_conferir">To check on a Mac, open the Apple menu and click <strong>About This Mac</strong>. On Windows, open <strong>Settings</strong>, <strong>System</strong>, <strong>About</strong>: the processor is listed under <strong>System type</strong>.</p></details>
+<details><summary data-t="p1">Do I need to type the code every time?</summary><p data-t="r1">No. Only the first time. After that, the computers recognize each other and connect on their own whenever they are on the same network.</p></details>
+<details><summary data-t="p2">Does it work both ways?</summary><p data-t="r2">Yes. Copy on Windows and paste on the Mac, or the other way around, and also between two Windows PCs or two Macs. There is nothing to choose or change.</p></details>
+<details><summary data-t="p3">Can someone on my network see what I copy?</summary><p data-t="r3">Everything travels encrypted, and only the computers you connected have the key to open it.</p></details>
+<details><summary data-t="p4">Do I need the internet?</summary><p data-t="r4">Only to download the app. To use it, the computers just need to be on the same network, over Wi-Fi or cable.</p></details>
+<details><summary data-t="p5">How do I get the computers to find each other?</summary><p data-t="r5">Keep both on the same network with copypaste open. On Windows, set the network as a <strong>Private network</strong> and allow the app through the firewall.</p></details>
+<details><summary data-t="p6">I got a new computer. What now?</summary><p data-t="r6">Click <em>Start group over…</em> on the one you kept. The group starts from scratch, with a new key, and you connect the new computer.</p></details>
 </div></section>
 </main>
-<footer><p><strong>copypaste</strong> · <a href="https://github.com/davifreire87/copypaste-app/releases">Versões</a> · <a href="https://github.com/davifreire87/copypaste-app">GitHub</a> · <a href="https://github.com/davifreire87/copypaste-app/blob/main/LICENCAS-DE-TERCEIROS.txt">Licenças das bibliotecas</a></p>
-<p>Mac é marca da Apple Inc. Windows é marca da Microsoft. O copypaste não tem ligação com nenhuma das duas.</p></footer>
+<footer><p><strong>copypaste</strong> · <a href="https://github.com/davifreire87/copypaste-app/releases" data-t="versoes">Releases</a> · <a href="https://github.com/davifreire87/copypaste-app">GitHub</a> · <a href="https://github.com/davifreire87/copypaste-app/blob/main/LICENCAS-DE-TERCEIROS.txt" data-t="licencas">Library licenses</a></p>
+<p data-t="marcas">Mac is a trademark of Apple Inc. Windows is a trademark of Microsoft. copypaste is not affiliated with either.</p></footer>
+<script>
+// O inglês é o que está no HTML; aqui só os outros dois.
+const TEXTOS = {
+pt: {
+descricao: `Copie em um computador e cole no outro, com sistemas iguais ou diferentes. Com criptografia pós-quântica, sem conta e sem servidor.`,
+previa: `Copie em um, cole no outro. Entre os seus computadores, com sistemas iguais ou diferentes, com criptografia.`,
+secoes: `Seções`,
+menu_seguranca: `Segurança`,
+menu_instalar: `Instalar`,
+menu_avisos: `Avisos`,
+menu_perguntas: `Perguntas`,
+idioma: `Idioma`,
+titulo: `Copie em um.<br>Cole no outro.`,
+frase: `Compartilhe o que você copia entre os seus computadores, com sistemas iguais ou diferentes. Textos, imagens e arquivos vão direto de um para o outro, com criptografia pós-quântica.`,
+baixar_windows: `Baixar para Windows`,
+baixar_mac: `Baixar para Mac`,
+compat: `Windows 10 ou mais novo · macOS 13 ou mais novo, em qualquer Mac`,
+capa: `Desenho em 8 bits: textos, fotos e arquivos saltam de um Mac para um computador com Windows, e do Windows para o Mac.`,
+como: `Você já sabe usar`,
+passo1: `Abra nos dois`,
+passo1_texto: `Só aparece um ícone, perto do relógio no Windows e no alto da tela no Mac. Os computadores se acham sozinhos.`,
+passo2: `Conecte uma vez só`,
+passo2_texto: `No primeiro uso, um mostra um código de 6 números e você digita no outro. Depois eles se conectam sozinhos, sem código.`,
+passo3: `Copie e cole`,
+passo3_texto: `Com os atalhos de sempre, nos dois sentidos. O que você copia em um já fica pronto para colar no outro.`,
+seguro: `Seguro do começo ao fim`,
+seguro_intro: `O que você copia é seu. Por isso o copypaste foi feito para que só os seus computadores consigam ler.`,
+ligados: `Desenho em 8 bits: um Mac e um computador com Windows ligados direto, com um cadeado no caminho.`,
+pq: `Criptografia pós-quântica`,
+pq_texto: `Pronta para a era dos computadores quânticos: ML-KEM-768, o padrão do NIST, somada à criptografia X25519 em toda conexão.`,
+ponta: `De ponta a ponta`,
+ponta_texto: `Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise.`,
+direto: `Direto, sem servidor nem conta`,
+direto_texto: `O conteúdo vai pela sua rede, sem passar pela internet, por nuvem nem por nós. Sem e-mail e sem login.`,
+codigo: `Código que protege a entrada`,
+codigo_texto: `Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros. Só entra quem você deixar.`,
+cofre: `Chave guardada no cofre`,
+cofre_texto: `A chave do seu grupo fica nas Chaves do Mac e no Gerenciador de Credenciais do Windows, nunca em um arquivo solto.`,
+historico: `O app não faz histórico`,
+historico_texto: `Textos e imagens nunca são gravados no disco. Arquivos passam por uma pasta temporária, limpa quando você sai do app. Senhas que o seu gerenciador marca como secretas também ficam fora do histórico do Windows.`,
+controle: `<strong>Você no controle.</strong> Vai copiar algo que deve ficar só neste computador, como uma senha? Clique em <em>Pausar</em>, no menu do ícone. Nada sai até você retomar.`,
+dia: `Tudo o que você copia no dia a dia`,
+textos: `Textos`,
+textos_como: `<strong>Chegam sozinhos.</strong> Links, endereços, recados, códigos, com acentos e emojis.`,
+imagens: `Imagens e capturas de tela`,
+imagens_como: `<strong>Chegam sozinhas</strong>, prontas para colar.`,
+arquivos: `Fotos, documentos e outros arquivos`,
+arquivos_como: `<strong>Chegam sozinhos</strong>, um ou vários de uma vez.`,
+grandes: `Arquivos que somam mais de 100 MB`,
+grandes_como: `<strong>Você escolhe a hora.</strong> Clique em <em>Receber</em>, no menu do ícone, e acompanhe a porcentagem.`,
+instale: `Instale em poucos minutos`,
+no_windows: `No Windows`,
+win1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Baixe o copypaste.exe</a> e ponha em uma pasta definitiva.`,
+win2: `Abra e confirme os <a href="#avisos">dois avisos do Windows</a>.`,
+win3: `O ícone aparece perto do relógio. Se estiver atrás da seta <strong>^</strong>, arraste-o para fora dela.`,
+no_mac: `No Mac`,
+mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixe o copypaste para Mac</a>, abra o pacote e arraste o app para <strong>Aplicativos</strong>.`,
+mac2: `Abra e confirme os <a href="#avisos">avisos do Mac</a>.`,
+mac3: `O ícone aparece na barra de menus, no alto da tela.`,
+conectar: `Para conectar, no primeiro uso`,
+conectar_texto: `Em um computador, clique no ícone e em <em>Mostrar código</em>. No outro, em <em>Entrar em um grupo…</em>. Quando o menu mostrar <em>Conectado:</em>, está pronto.`,
+avisos: `Os avisos do Windows e do Mac`,
+avisos_intro: `Na primeira vez que você abre um app baixado da internet, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. <strong>Confirme só se você baixou o copypaste desta página.</strong>`,
+smart: `O Windows protegeu o computador`,
+smart_texto: `O Windows confirma com você os apps novos que você baixa da internet. Clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.`,
+firewall: `O firewall pergunta sobre a rede`,
+firewall_texto: `É por ela que chega o que você copia no outro computador. Marque só <strong>Redes privadas</strong> e clique em <strong>Permitir</strong>.`,
+gate: `O Mac não pode verificar o app`,
+gate_texto: `O Mac confirma com você os apps que você baixa da internet. Clique em <strong>OK</strong>. Depois, em <strong>Ajustes do Sistema</strong>, <strong>Privacidade e Segurança</strong>, clique em <strong>Abrir Mesmo Assim</strong>.`,
+chaves: `O copypaste quer usar as Chaves`,
+chaves_texto: `É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê. Digite a senha do seu usuário e clique em <strong>Permitir Sempre</strong>.`,
+avisos_fim: `O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a <strong>rede local</strong>, que é por onde os seus computadores se acham: clique em <strong>Permitir</strong>. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.`,
+perguntas: `Perguntas comuns`,
+p_meu: `Funciona no meu computador?`,
+r_windows: `<strong>Windows 10 ou mais novo</strong>, em <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64 bits</a>`,
+r_mac: `<strong>macOS 13 Ventura ou mais novo</strong>, em Macs com Intel ou com chip da Apple (M1 em diante)`,
+r_conferir: `Para conferir no Mac, abra o menu Apple e clique em <strong>Sobre Este Mac</strong>. No Windows, abra <strong>Configurações</strong>, <strong>Sistema</strong>, <strong>Sobre</strong>: o processador aparece em <strong>Tipo de sistema</strong>.`,
+p1: `Preciso digitar o código toda vez?`,
+r1: `Não. Só na primeira vez. Depois, os computadores se reconhecem e se conectam sozinhos sempre que estiverem na mesma rede.`,
+p2: `Funciona nos dois sentidos?`,
+r2: `Sim. Copie no Windows e cole no Mac, ou o contrário, e também entre dois Windows ou dois Macs. Não precisa escolher nem mudar nada.`,
+p3: `Alguém na minha rede consegue ver o que eu copio?`,
+r3: `Tudo viaja criptografado, e só os computadores que você conectou têm a chave para abrir.`,
+p4: `Preciso de internet?`,
+r4: `Só para baixar o app. Para usar, basta que os computadores estejam na mesma rede, por Wi-Fi ou cabo.`,
+p5: `Como faço para os computadores se acharem?`,
+r5: `Deixe os dois na mesma rede e com o copypaste aberto. No Windows, marque a rede como <strong>Rede privada</strong> e permita o app no firewall.`,
+p6: `Troquei de computador. E agora?`,
+r6: `Clique em <em>Recomeçar grupo…</em> no que ficou com você. O grupo começa do zero, com uma chave nova, e você conecta o computador novo.`,
+versoes: `Versões`,
+licencas: `Licenças das bibliotecas`,
+marcas: `Mac é marca da Apple Inc. Windows é marca da Microsoft. O copypaste não tem ligação com nenhuma das duas.`,
+},
+es: {
+descricao: `Copia en un equipo y pega en el otro, con sistemas iguales o diferentes. Con criptografía poscuántica, sin cuenta y sin servidor.`,
+previa: `Copia en uno, pega en el otro. Entre tus equipos, con sistemas iguales o diferentes, con cifrado.`,
+secoes: `Secciones`,
+menu_seguranca: `Seguridad`,
+menu_instalar: `Instalar`,
+menu_avisos: `Avisos`,
+menu_perguntas: `Preguntas`,
+idioma: `Idioma`,
+titulo: `Copia en uno.<br>Pega en el otro.`,
+frase: `Comparte lo que copias entre tus equipos, con sistemas iguales o diferentes. Textos, imágenes y archivos van directo de uno a otro, con criptografía poscuántica.`,
+baixar_windows: `Descargar para Windows`,
+baixar_mac: `Descargar para Mac`,
+compat: `Windows 10 o posterior · macOS 13 o posterior, en cualquier Mac`,
+capa: `Dibujo en 8 bits: textos, fotos y archivos saltan de un Mac a un equipo con Windows, y de Windows al Mac.`,
+como: `Ya sabes usarlo`,
+passo1: `Ábrelo en los dos`,
+passo1_texto: `Solo aparece un icono, cerca del reloj en Windows y en la parte superior de la pantalla en el Mac. Los equipos se encuentran solos.`,
+passo2: `Conecta una sola vez`,
+passo2_texto: `La primera vez, uno muestra un código de 6 números y lo escribes en el otro. Después se conectan solos, sin código.`,
+passo3: `Copia y pega`,
+passo3_texto: `Con los atajos de siempre, en los dos sentidos. Lo que copias en uno queda listo para pegar en el otro.`,
+seguro: `Seguro de principio a fin`,
+seguro_intro: `Lo que copias es tuyo. Por eso copypaste está hecho para que solo tus equipos puedan leerlo.`,
+ligados: `Dibujo en 8 bits: un Mac y un equipo con Windows conectados directamente, con un candado en el camino.`,
+pq: `Criptografía poscuántica`,
+pq_texto: `Lista para la era de los equipos cuánticos: ML-KEM-768, el estándar del NIST, sumado al cifrado X25519 en cada conexión.`,
+ponta: `De extremo a extremo`,
+ponta_texto: `Todo sale cifrado de un equipo y solo se abre en el otro, con ChaCha20-Poly1305 y el protocolo Noise.`,
+direto: `Directo, sin servidor ni cuenta`,
+direto_texto: `El contenido va por tu red, sin pasar por internet, por la nube ni por nosotros. Sin correo y sin inicio de sesión.`,
+codigo: `Un código que protege la entrada`,
+codigo_texto: `Vale 2 minutos, sirve una vez y se cancela después de 3 errores. Solo entra quien tú dejes.`,
+cofre: `Clave guardada en la bóveda`,
+cofre_texto: `La clave de tu grupo queda en el llavero del Mac y en el Administrador de credenciales de Windows, nunca en un archivo suelto.`,
+historico: `La app no guarda historial`,
+historico_texto: `Los textos e imágenes nunca se graban en el disco. Los archivos pasan por una carpeta temporal, que se limpia al salir de la app. Las contraseñas que tu gestor marca como secretas también quedan fuera del historial de Windows.`,
+controle: `<strong>Tú mandas.</strong> ¿Vas a copiar algo que debe quedarse solo en este equipo, como una contraseña? Haz clic en <em>Pausar</em>, en el menú del icono. Nada sale hasta que reanudes.`,
+dia: `Todo lo que copias a diario`,
+textos: `Textos`,
+textos_como: `<strong>Llegan solos.</strong> Enlaces, direcciones, recados, códigos, con acentos y emojis.`,
+imagens: `Imágenes y capturas de pantalla`,
+imagens_como: `<strong>Llegan solas</strong>, listas para pegar.`,
+arquivos: `Fotos, documentos y otros archivos`,
+arquivos_como: `<strong>Llegan solos</strong>, uno o varios a la vez.`,
+grandes: `Archivos que suman más de 100 MB`,
+grandes_como: `<strong>Tú eliges el momento.</strong> Haz clic en <em>Recibir</em>, en el menú del icono, y sigue el porcentaje.`,
+instale: `Instálalo en pocos minutos`,
+no_windows: `En Windows`,
+win1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Descarga copypaste.exe</a> y ponlo en una carpeta definitiva.`,
+win2: `Ábrelo y confirma los <a href="#avisos">dos avisos de Windows</a>.`,
+win3: `El icono aparece cerca del reloj. Si está detrás de la flecha <strong>^</strong>, arrástralo fuera de ella.`,
+no_mac: `En Mac`,
+mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Descarga copypaste para Mac</a>, abre el paquete y arrastra la app a <strong>Aplicaciones</strong>.`,
+mac2: `Ábrela y confirma los <a href="#avisos">avisos del Mac</a>.`,
+mac3: `El icono aparece en la barra de menús, en la parte superior de la pantalla.`,
+conectar: `Para conectar, la primera vez`,
+conectar_texto: `En un equipo, haz clic en el icono y en <em>Mostrar código</em>. En el otro, en <em>Unirse a un grupo…</em>. Cuando el menú muestre <em>Conectado:</em>, está listo.`,
+avisos: `Los avisos de Windows y del Mac`,
+avisos_intro: `La primera vez que abres una app descargada de internet, Windows y el Mac piden tu confirmación. Es su protección funcionando. <strong>Confirma solo si descargaste copypaste desde esta página.</strong>`,
+smart: `Windows protegió su PC`,
+smart_texto: `Windows confirma contigo las apps nuevas que descargas de internet. Haz clic en <strong>Más información</strong> y en <strong>Ejecutar de todas formas</strong>.`,
+firewall: `El firewall pregunta por la red`,
+firewall_texto: `Por ella llega lo que copias en el otro equipo. Marca solo <strong>Redes privadas</strong> y haz clic en <strong>Permitir</strong>.`,
+gate: `El Mac no puede verificar la app`,
+gate_texto: `El Mac confirma contigo las apps que descargas de internet. Haz clic en <strong>OK</strong>. Después, en <strong>Ajustes del Sistema</strong>, <strong>Privacidad y seguridad</strong>, haz clic en <strong>Abrir igualmente</strong>.`,
+chaves: `copypaste quiere usar el llavero`,
+chaves_texto: `Es la bóveda del Mac, donde queda la clave de tu grupo. Quien pide la contraseña es el Mac, y la app no la ve. Escribe la contraseña de tu usuario y haz clic en <strong>Permitir siempre</strong>.`,
+avisos_fim: `El Mac también avisa que la app se abrirá con el sistema, algo que activas y desactivas en el menú del icono. En macOS 15 o posterior, pregunta por la <strong>red local</strong>, que es por donde tus equipos se encuentran: haz clic en <strong>Permitir</strong>. Cuando instalas una versión nueva, el Mac puede pedir las confirmaciones de nuevo.`,
+perguntas: `Preguntas frecuentes`,
+p_meu: `¿Funciona en mi equipo?`,
+r_windows: `<strong>Windows 10 o posterior</strong>, en <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64 bits</a>`,
+r_mac: `<strong>macOS 13 Ventura o posterior</strong>, en Macs con Intel o con chip de Apple (M1 en adelante)`,
+r_conferir: `Para comprobarlo en el Mac, abre el menú Apple y haz clic en <strong>Acerca de este Mac</strong>. En Windows, abre <strong>Configuración</strong>, <strong>Sistema</strong>, <strong>Acerca de</strong>: el procesador aparece en <strong>Tipo de sistema</strong>.`,
+p1: `¿Tengo que escribir el código cada vez?`,
+r1: `No. Solo la primera vez. Después, los equipos se reconocen y se conectan solos siempre que estén en la misma red.`,
+p2: `¿Funciona en los dos sentidos?`,
+r2: `Sí. Copia en Windows y pega en el Mac, o al revés, y también entre dos equipos con Windows o dos Macs. No tienes que elegir ni cambiar nada.`,
+p3: `¿Alguien en mi red puede ver lo que copio?`,
+r3: `Todo viaja cifrado, y solo los equipos que conectaste tienen la clave para abrirlo.`,
+p4: `¿Necesito internet?`,
+r4: `Solo para descargar la app. Para usarla, basta con que los equipos estén en la misma red, por Wi-Fi o cable.`,
+p5: `¿Cómo hago para que los equipos se encuentren?`,
+r5: `Deja los dos en la misma red y con copypaste abierto. En Windows, marca la red como <strong>Red privada</strong> y permite la app en el firewall.`,
+p6: `Cambié de equipo. ¿Y ahora?`,
+r6: `Haz clic en <em>Reiniciar grupo…</em> en el que te quedaste. El grupo empieza de cero, con una clave nueva, y conectas el equipo nuevo.`,
+versoes: `Versiones`,
+licencas: `Licencias de las bibliotecas`,
+marcas: `Mac es una marca de Apple Inc. Windows es una marca de Microsoft. copypaste no tiene relación con ninguna de las dos.`,
+},
+};
+const ALVOS = [['data-t'], ['data-alt', 'alt'], ['data-label', 'aria-label'], ['data-content', 'content']];
+const LANG = {pt: 'pt-BR', en: 'en', es: 'es'};
+const SUFIXO = {pt: '.pt-BR', en: '', es: '.es'};
+const todos = seletor => document.querySelectorAll(seletor);
+TEXTOS.en = {};
+for (const [data, atributo] of ALVOS)
+  for (const e of todos(`[${data}]`)) TEXTOS.en[e.getAttribute(data)] = atributo ? e.getAttribute(atributo) : e.innerHTML;
+
+function mostrar(idioma) {
+  document.documentElement.lang = LANG[idioma];
+  for (const [data, atributo] of ALVOS)
+    for (const e of todos(`[${data}]`)) {
+      const texto = TEXTOS[idioma][e.getAttribute(data)];
+      if (atributo) e.setAttribute(atributo, texto); else e.innerHTML = texto;
+    }
+  for (const e of todos('[data-desenho]')) e.src = `arte/${e.dataset.desenho}${SUFIXO[idioma]}.svg`;
+  for (const b of todos('[data-lang]')) b.toggleAttribute('aria-current', b.dataset.lang === idioma);
+  for (const b of todos('[data-lang][aria-current]')) b.setAttribute('aria-current', 'true');
+}
+
+// Armazenamento bloqueado lança erro já no acesso: a troca vale só nesta visita.
+let guardado;
+try { guardado = localStorage.getItem('idioma'); } catch {}
+const valido = i => Object.hasOwn(LANG, i ?? '') ? i : null;
+const navegador = (navigator.languages?.[0] ?? navigator.language ?? '').split('-')[0].toLowerCase();
+mostrar(valido(new URLSearchParams(location.search).get('lang')) ?? valido(guardado) ?? valido(navegador) ?? 'en');
+
+document.querySelector('.globo').hidden = false;
+for (const b of todos('[data-lang]'))
+  b.addEventListener('click', () => {
+    mostrar(b.dataset.lang);
+    try { localStorage.setItem('idioma', b.dataset.lang); } catch {}
+    document.getElementById('idiomas').hidePopover();
+  });
+</script>
 </body>
 </html>
