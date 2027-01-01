@@ -32,7 +32,7 @@
 |---|---|
 | ⚛️ **Post-quantum cryptography** | Ready for the age of quantum computers: ML-KEM-768, the NIST standard, added to X25519 on every connection |
 | 🔒 **End to end** | Everything leaves one computer encrypted and is only opened on the other, with ChaCha20-Poly1305 and the Noise protocol |
-| 🏠 **Direct, no server** | It travels over your network. Never through the internet, a cloud or us |
+| 🏠 **Direct, no server** | Your content travels over your network. Never through the internet, a cloud or us |
 | 👤 **No account, no sign-up** | No email, no login, none of your data |
 | 🔢 **A code that guards the door** | Valid for 2 minutes, works once and is canceled after 3 mistakes |
 | 🗝️ **Key kept in the vault** | In the Mac Keychain and in Windows Credential Manager |
@@ -66,11 +66,13 @@
 
 **On Mac**
 
-1. Download [copypaste for Mac](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz), open the package and drag the app to **Applications**.
-2. Open it and confirm the [Mac prompts](#on-mac).
-3. The icon appears in the menu bar, at the top of the screen.
+1. Download [copypaste for Mac](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz), open the package and open the app.
+2. Confirm the [Mac prompts](#on-mac).
+3. Click `Move`: the app goes to **Applications**, and the icon appears in the menu bar, at the top of the screen.
 
 **To connect, the first time:** on one computer, click the icon and then `Show code`. On the other, `Join a group…`. When the menu shows `Connected:`, you're ready.
+
+**Always on the latest version:** copypaste keeps itself up to date, and you don't have to do anything. You need the latest version to use it, and the app takes care of that for you.
 
 ## The Windows and Mac prompts
 
@@ -114,13 +116,13 @@ The first time you open an app downloaded from the internet, Windows and the Mac
 </tr>
 </table>
 
-The Mac also tells you the app will open at startup, which you turn on and off in the icon's menu. On macOS 15 or later, it asks about the **local network**, which is how your computers find each other: click **Allow**. When you install a new version, the Mac may ask for these confirmations again.
+The Mac also tells you the app will open at startup, which you turn on and off in the icon's menu. On macOS 15 or later, it asks about the **local network**, which is how your computers find each other: click **Allow**. After that, new versions come in on their own.
 
 ## Common questions
 
 <details><summary><b>Do I need to type the code every time?</b></summary><br>No. Only the first time. After that, the computers connect on their own whenever they are on the same network.</details>
 <details><summary><b>Can someone on my network see what I copy?</b></summary><br>Everything travels encrypted, and only the computers you connected have the key to open it.</details>
-<details><summary><b>Do I need the internet?</b></summary><br>Only to download the app. To use it, the computers just need to be on the same network, over Wi-Fi or cable.</details>
+<details><summary><b>Do I need the internet?</b></summary><br>To download the app and to keep it up to date: it connects at least once every 24 hours of use. What you copy still goes straight over your own network, by Wi-Fi or cable.</details>
 <details><summary><b>How do I get the computers to find each other?</b></summary><br>Keep both on the same network with copypaste open. On Windows, set the network as a <b>Private network</b> and allow the app through the firewall.</details>
 <details><summary><b>I got a new computer. What now?</b></summary><br>Click <code>Start group over…</code> on the one you kept and connect the new computer.</details>
 

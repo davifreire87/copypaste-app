@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>copypaste</title>
-<meta name="description" data-content="descricao" content="Copy on one computer and paste on the other, with the same system or different ones. With post-quantum cryptography, no account and no server.">
+<meta name="description" data-content="descricao" content="Copy on one computer and paste on the other, with the same system or different ones. With post-quantum cryptography, no account, straight over your own network.">
 <meta property="og:title" content="copypaste">
 <meta property="og:description" data-content="previa" content="Copy on one, paste on the other. Between your computers, with the same system or different ones, encrypted.">
 <meta property="og:type" content="website">
@@ -71,7 +71,7 @@ footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}foote
 <div class="abre" id="topo"><h1 data-t="titulo">Copy on one.<br>Paste on the other.</h1>
 <div><p data-t="frase">Share what you copy between your computers, whether they run the same system or different ones. Text, images and files go straight from one to the other, with post-quantum cryptography.</p>
 <div class="baixar"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe" data-t="baixar_windows">Download for Windows</a><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz" data-t="baixar_mac">Download for Mac</a></div>
-<p class="compat" data-t="compat">Windows 10 or later · macOS 13 or later, on any Mac</p></div></div>
+<p class="compat" data-t="compat">Windows 10 or later · macOS 13 or later, on any Mac · Updates itself</p></div></div>
 <img class="cena" src="arte/capa.svg" width="1280" height="608" data-alt="capa" alt="8-bit drawing: text, photos and files jump from a Mac to a Windows computer, and from Windows to the Mac.">
 </header>
 <main>
@@ -104,10 +104,12 @@ footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}foote
 <section class="campo" id="instalar"><h2 data-t="instale">Install in a few minutes</h2>
 <div class="duas instalar">
 <div><h3 data-t="no_windows">On Windows</h3><ol><li data-t="win1"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">Download copypaste.exe</a> and put it in a permanent folder.</li><li data-t="win2">Open it and confirm the <a href="#avisos">two Windows prompts</a>.</li><li data-t="win3">The icon appears near the clock. If it is behind the <strong>^</strong> arrow, drag it out.</li></ol></div>
-<div><h3 data-t="no_mac">On Mac</h3><ol><li data-t="mac1"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Download copypaste for Mac</a>, open the package and drag the app to <strong>Applications</strong>.</li><li data-t="mac2">Open it and confirm the <a href="#avisos">Mac prompts</a>.</li><li data-t="mac3">The icon appears in the menu bar, at the top of the screen.</li></ol></div>
+<div><h3 data-t="no_mac">On Mac</h3><ol><li data-t="mac1"><a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Download copypaste for Mac</a>, open the package and open the app.</li><li data-t="mac2">Confirm the <a href="#avisos">Mac prompts</a>.</li><li data-t="mac3">Click <em>Move</em>: the app goes to <strong>Applications</strong>, and the icon appears in the menu bar, at the top of the screen.</li></ol></div>
 </div>
 <h3 class="sistema" data-t="conectar">To connect, the first time</h3>
-<p class="intro" data-t="conectar_texto">On one computer, click the icon and then <em>Show code</em>. On the other, <em>Join a group…</em>. When the menu shows <em>Connected:</em>, you're ready.</p></section>
+<p class="intro" data-t="conectar_texto">On one computer, click the icon and then <em>Show code</em>. On the other, <em>Join a group…</em>. When the menu shows <em>Connected:</em>, you're ready.</p>
+<h3 class="sistema" data-t="nova">Always on the latest version</h3>
+<p class="intro" data-t="nova_texto">copypaste keeps itself up to date, and you don't have to do anything. You need the latest version to use it, and the app takes care of that for you.</p></section>
 <section id="avisos"><h2 data-t="avisos">The Windows and Mac prompts</h2>
 <p class="intro" data-t="avisos_intro">The first time you open an app downloaded from the internet, Windows and the Mac ask you to confirm. That's their protection at work. <strong>Confirm only if you downloaded copypaste from this page.</strong></p>
 <h3 class="sistema" data-t="no_windows">On Windows</h3>
@@ -120,7 +122,7 @@ footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}foote
 <div><img src="arte/alerta-gatekeeper.svg" data-desenho="alerta-gatekeeper" width="688" height="400" alt=""><h4 data-t="gate">The Mac can't verify the app</h4><p data-t="gate_texto">The Mac checks with you about apps you download from the internet. Click <strong>Done</strong> (or <strong>OK</strong>). Then, in <strong>System Settings</strong>, <strong>Privacy &amp; Security</strong>, click <strong>Open Anyway</strong>.</p></div>
 <div><img src="arte/alerta-chaves.svg" data-desenho="alerta-chaves" width="688" height="400" alt=""><h4 data-t="chaves">copypaste wants to use the Keychain</h4><p data-t="chaves_texto">It's the Mac's vault, where your group's key is kept. The Mac is the one asking for the password, and the app never sees it. Type your user password and click <strong>Always Allow</strong>.</p></div>
 </div>
-<p class="intro" data-t="avisos_fim">The Mac also tells you the app will open at startup, which you turn on and off in the icon's menu. On macOS 15 or later, it asks about the <strong>local network</strong>, which is how your computers find each other: click <strong>Allow</strong>. When you install a new version, the Mac may ask for these confirmations again.</p></section>
+<p class="intro" data-t="avisos_fim">The Mac also tells you the app will open at startup, which you turn on and off in the icon's menu. On macOS 15 or later, it asks about the <strong>local network</strong>, which is how your computers find each other: click <strong>Allow</strong>. After that, new versions come in on their own.</p></section>
 <section class="campo" id="perguntas"><h2 data-t="perguntas">Common questions</h2>
 <div class="perguntas">
 <details open><summary data-t="p_meu">Does it work on my computer?</summary>
@@ -129,7 +131,7 @@ footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}foote
 <details><summary data-t="p1">Do I need to type the code every time?</summary><p data-t="r1">No. Only the first time. After that, the computers recognize each other and connect on their own whenever they are on the same network.</p></details>
 <details><summary data-t="p2">Does it work both ways?</summary><p data-t="r2">Yes. Copy on Windows and paste on the Mac, or the other way around, and also between two Windows PCs or two Macs. There is nothing to choose or change.</p></details>
 <details><summary data-t="p3">Can someone on my network see what I copy?</summary><p data-t="r3">Everything travels encrypted, and only the computers you connected have the key to open it.</p></details>
-<details><summary data-t="p4">Do I need the internet?</summary><p data-t="r4">Only to download the app. To use it, the computers just need to be on the same network, over Wi-Fi or cable.</p></details>
+<details><summary data-t="p4">Do I need the internet?</summary><p data-t="r4">To download the app and to keep it up to date: it connects at least once every 24 hours of use. What you copy still goes straight over your own network, by Wi-Fi or cable.</p></details>
 <details><summary data-t="p5">How do I get the computers to find each other?</summary><p data-t="r5">Keep both on the same network with copypaste open. On Windows, set the network as a <strong>Private network</strong> and allow the app through the firewall.</p></details>
 <details><summary data-t="p6">I got a new computer. What now?</summary><p data-t="r6">Click <em>Start group over…</em> on the one you kept. The group starts from scratch, with a new key, and you connect the new computer.</p></details>
 </div></section>
@@ -140,7 +142,7 @@ footer{background:#0b1f44;color:#c9d8f5;font-size:16px}footer a{color:#fff}foote
 // O inglês é o que está no HTML; aqui só os outros dois.
 const TEXTOS = {
 pt: {
-descricao: `Copie em um computador e cole no outro, com sistemas iguais ou diferentes. Com criptografia pós-quântica, sem conta e sem servidor.`,
+descricao: `Copie em um computador e cole no outro, com sistemas iguais ou diferentes. Com criptografia pós-quântica, sem conta e direto pela sua rede.`,
 previa: `Copie em um, cole no outro. Entre os seus computadores, com sistemas iguais ou diferentes, com criptografia.`,
 secoes: `Seções`,
 menu_seguranca: `Segurança`,
@@ -152,7 +154,7 @@ titulo: `Copie em um.<br>Cole no outro.`,
 frase: `Compartilhe o que você copia entre os seus computadores, com sistemas iguais ou diferentes. Textos, imagens e arquivos vão direto de um para o outro, com criptografia pós-quântica.`,
 baixar_windows: `Baixar para Windows`,
 baixar_mac: `Baixar para Mac`,
-compat: `Windows 10 ou mais novo · macOS 13 ou mais novo, em qualquer Mac`,
+compat: `Windows 10 ou mais novo · macOS 13 ou mais novo, em qualquer Mac · Atualiza sozinho`,
 capa: `Desenho em 8 bits: textos, fotos e arquivos saltam de um Mac para um computador com Windows, e do Windows para o Mac.`,
 como: `Você já sabe usar`,
 passo1: `Abra nos dois`,
@@ -192,11 +194,13 @@ win1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/do
 win2: `Abra e confirme os <a href="#avisos">dois avisos do Windows</a>.`,
 win3: `O ícone aparece perto do relógio. Se estiver atrás da seta <strong>^</strong>, arraste-o para fora dela.`,
 no_mac: `No Mac`,
-mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixe o copypaste para Mac</a>, abra o pacote e arraste o app para <strong>Aplicativos</strong>.`,
-mac2: `Abra e confirme os <a href="#avisos">avisos do Mac</a>.`,
-mac3: `O ícone aparece na barra de menus, no alto da tela.`,
+mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Baixe o copypaste para Mac</a>, abra o pacote e abra o app.`,
+mac2: `Confirme os <a href="#avisos">avisos do Mac</a>.`,
+mac3: `Clique em <em>Mover</em>: o app vai para <strong>Aplicativos</strong>, e o ícone aparece na barra de menus, no alto da tela.`,
 conectar: `Para conectar, no primeiro uso`,
 conectar_texto: `Em um computador, clique no ícone e em <em>Mostrar código</em>. No outro, em <em>Entrar em um grupo…</em>. Quando o menu mostrar <em>Conectado:</em>, está pronto.`,
+nova: `Sempre na versão mais nova`,
+nova_texto: `O copypaste se mantém atualizado sozinho, e você não precisa fazer nada. Para usar, é preciso estar na versão mais nova, e o app cuida disso por você.`,
 avisos: `Os avisos do Windows e do Mac`,
 avisos_intro: `Na primeira vez que você abre um app baixado da internet, o Windows e o Mac pedem a sua confirmação. É a proteção deles funcionando. <strong>Confirme só se você baixou o copypaste desta página.</strong>`,
 smart: `O Windows protegeu o computador`,
@@ -207,7 +211,7 @@ gate: `O Mac não pode verificar o app`,
 gate_texto: `O Mac confirma com você os apps que você baixa da internet. Clique em <strong>OK</strong>. Depois, em <strong>Ajustes do Sistema</strong>, <strong>Privacidade e Segurança</strong>, clique em <strong>Abrir Mesmo Assim</strong>.`,
 chaves: `O copypaste quer usar as Chaves`,
 chaves_texto: `É o cofre do Mac, onde fica a chave do seu grupo. Quem pede a senha é o Mac, e o app não a vê. Digite a senha do seu usuário e clique em <strong>Permitir Sempre</strong>.`,
-avisos_fim: `O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a <strong>rede local</strong>, que é por onde os seus computadores se acham: clique em <strong>Permitir</strong>. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.`,
+avisos_fim: `O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a <strong>rede local</strong>, que é por onde os seus computadores se acham: clique em <strong>Permitir</strong>. Depois disso, as versões novas entram sozinhas.`,
 perguntas: `Perguntas comuns`,
 p_meu: `Funciona no meu computador?`,
 r_windows: `<strong>Windows 10 ou mais novo</strong>, em <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64 bits</a>`,
@@ -220,7 +224,7 @@ r2: `Sim. Copie no Windows e cole no Mac, ou o contrário, e também entre dois 
 p3: `Alguém na minha rede consegue ver o que eu copio?`,
 r3: `Tudo viaja criptografado, e só os computadores que você conectou têm a chave para abrir.`,
 p4: `Preciso de internet?`,
-r4: `Só para baixar o app. Para usar, basta que os computadores estejam na mesma rede, por Wi-Fi ou cabo.`,
+r4: `Para baixar o app e para ele se manter atualizado: ele se conecta ao menos uma vez a cada 24 horas de uso. O que você copia continua indo direto pela sua rede, por Wi-Fi ou cabo.`,
 p5: `Como faço para os computadores se acharem?`,
 r5: `Deixe os dois na mesma rede e com o copypaste aberto. No Windows, marque a rede como <strong>Rede privada</strong> e permita o app no firewall.`,
 p6: `Troquei de computador. E agora?`,
@@ -230,7 +234,7 @@ licencas: `Licenças das bibliotecas`,
 marcas: `Mac é marca da Apple Inc. Windows é marca da Microsoft. O copypaste não tem ligação com nenhuma das duas.`,
 },
 es: {
-descricao: `Copia en un equipo y pega en el otro, con sistemas iguales o diferentes. Con criptografía poscuántica, sin cuenta y sin servidor.`,
+descricao: `Copia en un equipo y pega en el otro, con sistemas iguales o diferentes. Con criptografía poscuántica, sin cuenta y directo por tu red.`,
 previa: `Copia en uno, pega en el otro. Entre tus equipos, con sistemas iguales o diferentes, con cifrado.`,
 secoes: `Secciones`,
 menu_seguranca: `Seguridad`,
@@ -242,7 +246,7 @@ titulo: `Copia en uno.<br>Pega en el otro.`,
 frase: `Comparte lo que copias entre tus equipos, con sistemas iguales o diferentes. Textos, imágenes y archivos van directo de uno a otro, con criptografía poscuántica.`,
 baixar_windows: `Descargar para Windows`,
 baixar_mac: `Descargar para Mac`,
-compat: `Windows 10 o posterior · macOS 13 o posterior, en cualquier Mac`,
+compat: `Windows 10 o posterior · macOS 13 o posterior, en cualquier Mac · Se actualiza solo`,
 capa: `Dibujo en 8 bits: textos, fotos y archivos saltan de un Mac a un equipo con Windows, y de Windows al Mac.`,
 como: `Ya sabes usarlo`,
 passo1: `Ábrelo en los dos`,
@@ -282,11 +286,13 @@ win1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/do
 win2: `Ábrelo y confirma los <a href="#avisos">dos avisos de Windows</a>.`,
 win3: `El icono aparece cerca del reloj. Si está detrás de la flecha <strong>^</strong>, arrástralo fuera de ella.`,
 no_mac: `En Mac`,
-mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Descarga copypaste para Mac</a>, abre el paquete y arrastra la app a <strong>Aplicaciones</strong>.`,
-mac2: `Ábrela y confirma los <a href="#avisos">avisos del Mac</a>.`,
-mac3: `El icono aparece en la barra de menús, en la parte superior de la pantalla.`,
+mac1: `<a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz">Descarga copypaste para Mac</a>, abre el paquete y abre la app.`,
+mac2: `Confirma los <a href="#avisos">avisos del Mac</a>.`,
+mac3: `Haz clic en <em>Mover</em>: la app va a <strong>Aplicaciones</strong>, y el icono aparece en la barra de menús, en la parte superior de la pantalla.`,
 conectar: `Para conectar, la primera vez`,
 conectar_texto: `En un equipo, haz clic en el icono y en <em>Mostrar código</em>. En el otro, en <em>Unirse a un grupo…</em>. Cuando el menú muestre <em>Conectado:</em>, está listo.`,
+nova: `Siempre en la versión más nueva`,
+nova_texto: `copypaste se mantiene actualizado solo, y no tienes que hacer nada. Para usarlo hace falta la versión más nueva, y la app se encarga de eso por ti.`,
 avisos: `Los avisos de Windows y del Mac`,
 avisos_intro: `La primera vez que abres una app descargada de internet, Windows y el Mac piden tu confirmación. Es su protección funcionando. <strong>Confirma solo si descargaste copypaste desde esta página.</strong>`,
 smart: `Windows protegió su PC`,
@@ -297,7 +303,7 @@ gate: `El Mac no puede verificar la app`,
 gate_texto: `El Mac confirma contigo las apps que descargas de internet. Haz clic en <strong>Listo</strong> (o <strong>Aceptar</strong>). Después, en <strong>Ajustes del Sistema</strong>, <strong>Privacidad y seguridad</strong>, haz clic en <strong>Abrir igualmente</strong>.`,
 chaves: `copypaste quiere usar el llavero`,
 chaves_texto: `Es la bóveda del Mac, donde queda la clave de tu grupo. Quien pide la contraseña es el Mac, y la app no la ve. Escribe la contraseña de tu usuario y haz clic en <strong>Permitir siempre</strong>.`,
-avisos_fim: `El Mac también avisa que la app se abrirá con el sistema, algo que activas y desactivas en el menú del icono. En macOS 15 o posterior, pregunta por la <strong>red local</strong>, que es por donde tus equipos se encuentran: haz clic en <strong>Permitir</strong>. Cuando instalas una versión nueva, el Mac puede pedir las confirmaciones de nuevo.`,
+avisos_fim: `El Mac también avisa que la app se abrirá con el sistema, algo que activas y desactivas en el menú del icono. En macOS 15 o posterior, pregunta por la <strong>red local</strong>, que es por donde tus equipos se encuentran: haz clic en <strong>Permitir</strong>. Después, las versiones nuevas entran solas.`,
 perguntas: `Preguntas frecuentes`,
 p_meu: `¿Funciona en mi equipo?`,
 r_windows: `<strong>Windows 10 o posterior</strong>, en <a href="https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste.exe">64 bits</a>`,
@@ -310,7 +316,7 @@ r2: `Sí. Copia en Windows y pega en el Mac, o al revés, y también entre dos e
 p3: `¿Alguien en mi red puede ver lo que copio?`,
 r3: `Todo viaja cifrado, y solo los equipos que conectaste tienen la clave para abrirlo.`,
 p4: `¿Necesito internet?`,
-r4: `Solo para descargar la app. Para usarla, basta con que los equipos estén en la misma red, por Wi-Fi o cable.`,
+r4: `Para descargar la app y para que se mantenga actualizada: se conecta al menos una vez cada 24 horas de uso. Lo que copias sigue yendo directo por tu red, por Wi-Fi o cable.`,
 p5: `¿Cómo hago para que los equipos se encuentren?`,
 r5: `Deja los dos en la misma red y con copypaste abierto. En Windows, marca la red como <strong>Red privada</strong> y permite la app en el firewall.`,
 p6: `Cambié de equipo. ¿Y ahora?`,

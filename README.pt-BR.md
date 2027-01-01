@@ -32,7 +32,7 @@
 |---|---|
 | ⚛️ **Criptografia pós-quântica** | Pronta para a era dos computadores quânticos: ML-KEM-768, o padrão do NIST, somada à X25519 em toda conexão |
 | 🔒 **De ponta a ponta** | Tudo sai cifrado de um computador e só é aberto no outro, com ChaCha20-Poly1305 e o protocolo Noise |
-| 🏠 **Direto, sem servidor** | Vai pela sua rede. Não passa pela internet, por nuvem nem por nós |
+| 🏠 **Direto, sem servidor** | O conteúdo vai pela sua rede. Não passa pela internet, por nuvem nem por nós |
 | 👤 **Sem conta, sem cadastro** | Nada de e-mail, login ou dados seus |
 | 🔢 **Código que protege a entrada** | Vale por 2 minutos, serve uma vez e é cancelado depois de 3 erros |
 | 🗝️ **Chave guardada no cofre** | Nas Chaves do Mac e no Gerenciador de Credenciais do Windows |
@@ -66,11 +66,13 @@
 
 **No Mac**
 
-1. Baixe o [copypaste para Mac](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz), abra o pacote e arraste o app para **Aplicativos**.
-2. Abra e confirme os [avisos do Mac](#no-mac).
-3. O ícone aparece na barra de menus, no alto da tela.
+1. Baixe o [copypaste para Mac](https://github.com/davifreire87/copypaste-app/releases/latest/download/copypaste-mac.tar.gz), abra o pacote e abra o app.
+2. Confirme os [avisos do Mac](#no-mac).
+3. Clique em `Mover`: o app vai para **Aplicativos**, e o ícone aparece na barra de menus, no alto da tela.
 
 **Para conectar, no primeiro uso:** em um computador, clique no ícone e em `Mostrar código`. No outro, em `Entrar em um grupo…`. Quando o menu mostrar `Conectado:`, está pronto.
+
+**Sempre na versão mais nova:** O copypaste se mantém atualizado sozinho, e você não precisa fazer nada. Para usar, é preciso estar na versão mais nova, e o app cuida disso por você.
 
 ## Os avisos do Windows e do Mac
 
@@ -114,13 +116,13 @@ Na primeira vez que você abre um app baixado da internet, o Windows e o Mac ped
 </tr>
 </table>
 
-O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a **rede local**, que é por onde os seus computadores se acham: clique em **Permitir**. Quando você instala uma versão nova, o Mac pode pedir as confirmações de novo.
+O Mac também avisa que o app vai abrir com o sistema, o que você liga e desliga no menu do ícone. No macOS 15 ou mais novo, ele pergunta sobre a **rede local**, que é por onde os seus computadores se acham: clique em **Permitir**. Depois disso, as versões novas entram sozinhas.
 
 ## Perguntas comuns
 
 <details><summary><b>Preciso digitar o código toda vez?</b></summary><br>Não. Só na primeira vez. Depois, os computadores se conectam sozinhos sempre que estiverem na mesma rede.</details>
 <details><summary><b>Alguém na minha rede consegue ver o que eu copio?</b></summary><br>Tudo viaja criptografado, e só os computadores que você conectou têm a chave para abrir.</details>
-<details><summary><b>Preciso de internet?</b></summary><br>Só para baixar o app. Para usar, basta que os computadores estejam na mesma rede, por Wi-Fi ou cabo.</details>
+<details><summary><b>Preciso de internet?</b></summary><br>Para baixar o app e para ele se manter atualizado: ele se conecta ao menos uma vez a cada 24 horas de uso. O que você copia continua indo direto pela sua rede, por Wi-Fi ou cabo.</details>
 <details><summary><b>Como faço para os computadores se acharem?</b></summary><br>Deixe os dois na mesma rede e com o copypaste aberto. No Windows, marque a rede como <b>Rede privada</b> e permita o app no firewall.</details>
 <details><summary><b>Troquei de computador. E agora?</b></summary><br>Clique em <code>Recomeçar grupo…</code> no que ficou com você e conecte o computador novo.</details>
 
